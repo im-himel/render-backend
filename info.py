@@ -1,0 +1,149 @@
+import re
+from os import environ, getenv
+from typing import Set, Optional, List, Dict
+from Script import script  # Custom script file with caption & other settings
+
+# 🚀 Bot Session and Token Information
+SESSION = environ.get('SESSION', 'Webavbot')  # Pyrogram client session name
+
+API_ID = int(environ.get('API_ID') or '0')  # Telegram API ID
+API_HASH = environ.get('API_HASH', '')  # Telegram API Hash
+BOT_TOKEN = environ.get('BOT_TOKEN', '')  # Telegram Bot Token
+
+# 👑, Channels & Logs
+BIN_CHANNEL = int(environ.get("BIN_CHANNEL", '-1004480776281'))  # File storage channel
+LOG_CHANNEL = int(environ.get("LOG_CHANNEL", '-1004395668997'))  # General log channel
+PREMIUM_LOGS = int(environ.get("PREMIUM_LOGS", '-1004395668997'))  # Premium user actions log
+VERIFIED_LOG = int(environ.get('VERIFIED_LOG', '-1004395668997'))  # Verified user actions log
+SUPPORT_GROUP = int(environ.get("SUPPORT_GROUP", "-1003997016782"))
+
+# add admin IDs 11111 2222 3333 and add auth channel IDs -100XXX -100XXX -100XXX
+ADMINS = list(map(int, environ.get('ADMINS', '6452568052').split()))  # List of admin user IDs
+AUTH_CHANNEL = list(map(int, environ.get("AUTH_CHANNEL", "-5475690409").split()))  # Allowed channels for authorization
+
+# username add without @
+OWNER_USERNAME = environ.get("OWNER_USERNAME", 'urtohi')  # Owner's username
+BOT_USERNAME = environ.get("BOT_USERNAME", 'VYNTRA_STRMBot')  # Bot's username
+
+# 🔗 Channel & Support Links
+CHANNEL = environ.get('CHANNEL', 'https://t.me/+XrMOQK56bTgwZWNl')  # Updates channel
+SUPPORT = environ.get('SUPPORT', 'https://t.me/+XrMOQK56bTgwZWNl')  # Support group
+HOW_TO_VERIFY = environ.get('HOW_TO_VERIFY', 'https://t.me/')  # Verification guide link
+HOW_TO_OPEN = environ.get('HOW_TO_OPEN', 'https://t.me/')  # File access guide link
+
+# ✅ Feature Toggles (True/False)
+VERIFY = environ.get("VERIFY", True)  # Enable user verification
+FSUB = environ.get("FSUB", True)  # Force Subscribe feature
+ENABLE_LIMIT = environ.get("ENABLE_LIMIT", True)  # Enable file limits
+BATCH_VERIFY = environ.get("BATCH_VERIFY", False)  # Verify files in batch
+IS_SHORTLINK = bool(environ.get('IS_SHORTLINK', False))  # Enable channel shortlink creation
+MAINTENANCE_MODE = environ.get("MAINTENANCE_MODE", False)  # Put bot in maintenance
+PROTECT_CONTENT = environ.get('PROTECT_CONTENT', False)  # Enable content protection
+PUBLIC_FILE_STORE = environ.get('PUBLIC_FILE_STORE', True)  # Public or private file visibility
+BATCH_PROTECT_CONTENT = environ.get('BATCH_PROTECT_CONTENT', False)  # Batch file protection
+
+# 🔗 Shortlink Configuration
+SHORTLINK_URL = environ.get('SHORTLINK_URL', 'cuty.io')  # Shortener site
+SHORTLINK_API = environ.get('SHORTLINK_API', '')  # API key for shortlink
+
+# 💾 MongoDB Connection Information
+DB_URL = environ.get('DATABASE_URI', '')  # MongoDB connection URI
+DB_NAME = environ.get('DATABASE_NAME', "cluster0")  # MongoDB database name
+
+# 📸 all Media (Images)
+QR_CODE = environ.get('QR_CODE', 'https://www.tbsnews.net/sites/default/files/styles/big_3/public/images/2024/09/12/3ede081fe791711d1ebd24e5d5072e169ff089785d251345.jpg')  # QR Code image
+VERIFY_IMG = environ.get("VERIFY_IMG", "https://graph.org/file/1669ab9af68eaa62c3ca4.jpg")  # Verify success image
+AUTH_PICS = environ.get('AUTH_PICS', 'https://ibb.co/tPpNdgK3')  # Auth step image
+PICS = environ.get('PICS', 'https://envs.sh/_pM.jpg')  # Default info image
+FILE_PIC = environ.get('FILE_PIC', 'https://ibb.co/0yLJqB7D') # file image 
+
+# 📝 File Captions
+FILE_CAPTION = environ.get('FILE_CAPTION', f"{script.CAPTION}")  # Caption for single file
+BATCH_FILE_CAPTION = environ.get('BATCH_FILE_CAPTION', f"{script.CAPTION}")  # Caption for batch files
+CHANNEL_FILE_CAPTION = environ.get('CHANNEL_FILE_CAPTION', f"{script.CAPTION}")  # Caption for channel posts
+
+# ⏱️ Time & Rate Limit Settings
+PING_INTERVAL = int(environ.get("PING_INTERVAL", "1200"))  # Ping interval in seconds (20 minutes)
+SLEEP_THRESHOLD = int(getenv('SLEEP_THRESHOLD', '60'))  # Threshold for sleep delay
+RATE_LIMIT_TIMEOUT = int(environ.get("RATE_LIMIT_TIMEOUT", "600"))  # Rate limit time (10 mins)
+MAX_FILES = int(environ.get("MAX_FILES", "6"))  # Max files allowed per user
+VERIFY_EXPIRE = int(environ.get('VERIFY_EXPIRE', "28800"))  # Time (in secods) after which verification expires
+
+# ⚙️ Worker Configuration
+WORKERS = int(getenv('WORKERS', '4'))  # Number of async workers
+MULTI_CLIENT = False  # Enable multi-client handling (if needed)
+
+# 🔧 App/Heroku Configuration
+name = str(environ.get('name', 'avbotz'))  # Project name
+APP_NAME = None
+if 'DYNO' in environ:
+    ON_HEROKU = True
+    APP_NAME = str(getenv('APP_NAME'))  # Heroku app name (optional)
+else:
+    ON_HEROKU = False
+
+# 🌐 Server Settings
+# PORT is the INTERNAL listening port of the aiohttp server (bot.py binds to it).
+# It is NOT automatically a public port: platforms such as Render/Heroku inject their own
+# PORT (e.g. 10000) and expose the app on 443/80 through a reverse proxy.
+PORT = int(getenv('PORT', '2626'))  # Internal port the web server listens on
+NO_PORT = str(getenv("NO_PORT", False)).lower() in ("true", "1", "yes")  # Disable port in public URL
+HAS_SSL = str(getenv("HAS_SSL", False)).lower() in ("true", "1", "yes")  # Public URL uses HTTPS (set by env, never inferred from request headers)
+BIND_ADDRESS = getenv("WEB_SERVER_BIND_ADDRESS", "127.0.0.1")  # Server bind address
+
+
+def _clean_host(value: str) -> str:
+    """Reduce a user supplied FQDN to a bare host[:port] (drops scheme, paths and slashes)."""
+    value = (value or "").strip()
+    if "://" in value:
+        value = value.split("://", 1)[1]
+    return value.split("/", 1)[0].strip()
+
+
+def _parse_port(value, default: int) -> int:
+    try:
+        port = int(str(value).strip())
+    except (TypeError, ValueError):
+        return default
+    return port if 0 < port < 65536 else default
+
+
+FQDN = _clean_host(getenv("FQDN", "vyntra.devs.surf")) or BIND_ADDRESS  # Public domain name (fallback: bind address)
+# Port shown in public URLs when NO_PORT is False. Defaults to PORT (previous behaviour),
+# but can be set separately so the public port never has to equal the internal one.
+PUBLIC_PORT = _parse_port(getenv("PUBLIC_PORT"), PORT)
+PORT_SEGMENT = "" if NO_PORT else f":{PUBLIC_PORT}"  # ":port" or empty (no slash here)
+PROTOCOL = "https" if HAS_SSL else "http"  # Protocol for public URL
+# Base URL always ends with exactly one "/", with or without a port.
+URL = f"{PROTOCOL}://{FQDN}{PORT_SEGMENT}/"
+
+
+def build_url(path: str = "", query: Optional[Dict[str, str]] = None, base: Optional[str] = None) -> str:
+    """Join `path` onto the public base URL with exactly one "/" between them.
+
+    Each path segment is percent-encoded (the "/" separators are kept), and `query`
+    values are encoded with urlencode, so a value like hash=AgAD_B is preserved.
+    """
+    from urllib.parse import quote, urlencode
+    root = (base or URL).rstrip("/") + "/"
+    segments = [quote(str(seg), safe="") for seg in str(path).split("/") if seg]
+    url = root + "/".join(segments)
+    if query:
+        url += "?" + urlencode(query)
+    return url
+
+
+if NO_PORT and not HAS_SSL and FQDN not in ("127.0.0.1", "localhost", "0.0.0.0"):
+    import logging
+    logging.getLogger(__name__).warning(
+        "NO_PORT is enabled but HAS_SSL is False: public links will be http://%s/. "
+        "If your platform serves the site over HTTPS (Render, Heroku, Vercel proxy), set HAS_SSL=True "
+        "or browsers will block the player as mixed content.", FQDN)
+
+# Multi-instance settings. Only the primary receives bot updates and runs background jobs,
+# so backups never send duplicate replies. Backups serve pages and streams.
+INSTANCE_ROLE = getenv("INSTANCE_ROLE", "primary").strip().lower()
+IS_PRIMARY = INSTANCE_ROLE == "primary"
+INSTANCE_ID = getenv("INSTANCE_ID", INSTANCE_ROLE)
+ALLOWED_ORIGINS = {o.strip().rstrip("/") for o in getenv("ALLOWED_ORIGINS", "").split(",") if o.strip()}
+PROXY_SECRET = getenv("PROXY_SECRET", "")

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Dont Remove My Credit @AV_BOTz_UPDATE -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+
+  <title>{{ file_name|e }} · VYNTRA</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23000'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23e5262e'/%3E%3C/svg%3E">
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --brand: #e5262e;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background: #000;
+      overflow: hidden;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      display: grid;
+      place-items: center;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    /* Responsive 16:9 player frame */
+    .frame {
+      position: relative;
+      width: min(100vw, calc(100vh * 16 / 9));
+      width: min(100vw, calc(100dvh * 16 / 9));
+      aspect-ratio: 16 / 9;
+      background: #000;
+    }
+
+    movi-player {
+      display: block;
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      background: #000;
+      --movi-accent: var(--brand);
+    }
+
+    /* Player error screen */
+    movi-player::part(error-screen) {
+      background: #000;
+    }
+
+    movi-player::part(error-title) {
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+
+    movi-player::part(error-message) {
+      color: #9a9a9a;
+    }
+
+    movi-player::part(error-button) {
+      border-radius: 999px;
+    }
+
+    /* Script loading fallback */
+    .fail {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-content: center;
+      gap: 12px;
+      text-align: center;
+      padding: 16px;
+      color: #9a9a9a;
+      font-size: 14px;
+    }
+
+    .fail[hidden] {
+      display: none;
+    }
+
+    .fail button {
+      justify-self: center;
+      padding: 10px 22px;
+      border: 0;
+      border-radius: 999px;
+      background: #fff;
+      color: #000;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .fail button:hover {
+      background: var(--brand);
+      color: #fff;
+    }
+  </style>
+
+  <script
+    type="module"
+    src="https://cdn.jsdelivr.net/npm/movi-player@0.4.0/dist/element.js"
+    onerror="document.getElementById('fail').hidden = false">
+  </script>
+</head>
+
+<body data-src="{{ file_url|e }}">
+
+  <div class="frame">
+
+    <movi-player
+      id="player"
+      controls
+      autoplay
+      playsinline
+      fastseek
+      resume
+      fallback="native"
+      objectfit="contain"
+      theme="dark"
+      themecolor="#e5262e #e5262e"
+      persist="volume speed aspect audiolang subtitlelang"
+      persistkey="vyntra"
+      showtitle
+      title="{{ file_name|e }}">
+    </movi-player>
+
+    <div class="fail" id="fail" hidden>
+      <span>Player failed to load. Check your connection and try again.</span>
+      <button type="button" onclick="location.reload()">Reload</button>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var player = document.getElementById('player');
+      var src = document.body.getAttribute('data-src');
+
+      /*
+       * Keep the stream on the current origin.
+       * This can help avoid cross-origin issues when the generated
+       * URL uses a different hostname for the same server.
+       */
+      try {
+        var u = new URL(src, location.href);
+
+        src = u.origin === location.origin
+          ? u.href
+          : location.origin + u.pathname + u.search;
+      } catch (e) {
+        console.error('Invalid stream URL:', e);
+      }
+
+      player.setAttribute('src', src);
+    })();
+  </script>
+
+</body>
+</html>

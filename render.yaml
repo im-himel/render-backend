@@ -1,0 +1,170 @@
+# 1 primary + 2 backups. Copy a backup block to add more. Keep shared values identical.
+services:
+  - name: vyntra-primary
+    type: web
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python bot.py"
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.8
+      - key: INSTANCE_ROLE
+        value: primary
+      - key: INSTANCE_ID
+        value: primary
+      - key: NO_PORT
+        value: "True"
+      - key: HAS_SSL
+        value: "True"
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: BOT_USERNAME
+        sync: false
+      - key: DATABASE_URI
+        sync: false
+      - key: DATABASE_NAME
+        sync: false
+      - key: BIN_CHANNEL
+        sync: false
+      - key: LOG_CHANNEL
+        sync: false
+      - key: PREMIUM_LOGS
+        sync: false
+      - key: VERIFIED_LOG
+        sync: false
+      - key: SUPPORT_GROUP
+        sync: false
+      - key: AUTH_CHANNEL
+        sync: false
+      - key: ADMINS
+        sync: false
+      - key: OWNER_USERNAME
+        sync: false
+      - key: FQDN
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: PROXY_SECRET
+        sync: false
+      - key: SHORTLINK_URL
+        sync: false
+      - key: SHORTLINK_API
+        sync: false
+  - name: vyntra-backup-1
+    type: web
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python bot.py"
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.8
+      - key: INSTANCE_ROLE
+        value: backup
+      - key: INSTANCE_ID
+        value: backup-1
+      - key: NO_PORT
+        value: "True"
+      - key: HAS_SSL
+        value: "True"
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: BOT_USERNAME
+        sync: false
+      - key: DATABASE_URI
+        sync: false
+      - key: DATABASE_NAME
+        sync: false
+      - key: BIN_CHANNEL
+        sync: false
+      - key: LOG_CHANNEL
+        sync: false
+      - key: PREMIUM_LOGS
+        sync: false
+      - key: VERIFIED_LOG
+        sync: false
+      - key: SUPPORT_GROUP
+        sync: false
+      - key: AUTH_CHANNEL
+        sync: false
+      - key: ADMINS
+        sync: false
+      - key: OWNER_USERNAME
+        sync: false
+      - key: FQDN
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: PROXY_SECRET
+        sync: false
+      - key: SHORTLINK_URL
+        sync: false
+      - key: SHORTLINK_API
+        sync: false
+  - name: vyntra-backup-2
+    type: web
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python bot.py"
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.8
+      - key: INSTANCE_ROLE
+        value: backup
+      - key: INSTANCE_ID
+        value: backup-2
+      - key: NO_PORT
+        value: "True"
+      - key: HAS_SSL
+        value: "True"
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: BOT_USERNAME
+        sync: false
+      - key: DATABASE_URI
+        sync: false
+      - key: DATABASE_NAME
+        sync: false
+      - key: BIN_CHANNEL
+        sync: false
+      - key: LOG_CHANNEL
+        sync: false
+      - key: PREMIUM_LOGS
+        sync: false
+      - key: VERIFIED_LOG
+        sync: false
+      - key: SUPPORT_GROUP
+        sync: false
+      - key: AUTH_CHANNEL
+        sync: false
+      - key: ADMINS
+        sync: false
+      - key: OWNER_USERNAME
+        sync: false
+      - key: FQDN
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: PROXY_SECRET
+        sync: false
+      - key: SHORTLINK_URL
+        sync: false
+      - key: SHORTLINK_API
+        sync: false
