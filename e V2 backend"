@@ -1,0 +1,2202 @@
+Dockerfile:1: trailing whitespace.
+[32m+[m[32mFROM python:3.10.8-slim-buster[m[41m[m
+Dockerfile:2: trailing whitespace.
+[32m+[m[41m[m
+Dockerfile:3: trailing whitespace.
+[32m+[m[32m# Fix Debian Buster repo issue[m[41m[m
+Dockerfile:4: trailing whitespace.
+[32m+[m[32mRUN sed -i 's|http://deb.debian.org/debian|http://archive.debian.org/debian|g' /etc/apt/sources.list && \[m[41m[m
+Dockerfile:5: trailing whitespace.
+[32m+[m[32m    sed -i 's|http://security.debian.org/debian-security|http://archive.debian.org/debian-security|g' /etc/apt/sources.list && \[m[41m[m
+Dockerfile:6: trailing whitespace.
+[32m+[m[32m    echo 'Acquire::Check-Valid-Until "false";' > /etc/apt/apt.conf.d/99no-check-valid-until && \[m[41m[m
+Dockerfile:7: trailing whitespace.
+[32m+[m[32m    apt update && apt install -y git[m[41m[m
+Dockerfile:8: trailing whitespace.
+[32m+[m[41m[m
+Dockerfile:9: trailing whitespace.
+[32m+[m[32mCOPY requirements.txt /requirements.txt[m[41m[m
+Dockerfile:10: trailing whitespace.
+[32m+[m[32mRUN pip install --upgrade pip && pip install -r /requirements.txt[m[41m[m
+Dockerfile:11: trailing whitespace.
+[32m+[m[41m[m
+Dockerfile:12: trailing whitespace.
+[32m+[m[32mWORKDIR /app[m[41m[m
+Dockerfile:13: trailing whitespace.
+[32m+[m[32mCOPY . /app[m[41m[m
+Dockerfile:14: trailing whitespace.
+[32m+[m[41m[m
+Dockerfile:15: trailing whitespace.
+[32m+[m[32mCMD ["python", "bot.py"][m[41m[m
+LICENSE:22: new blank line at EOF.
+Procfile:3: trailing whitespace.
+[32m+[m[32m#Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+Procfile:4: trailing whitespace.
+[32m+[m[32m#This Repo Is By @BOT_OWNER26[m[41m [m
+Script.py:1: trailing whitespace.
+[32m+[m[32mclass script(object):[m[41m[m
+Script.py:2: trailing whitespace.
+[32m+[m[32m    START_TXT = """<b>Hᴇʏ {}, </b>\n\n<i>send me a file or add me as an admin to any channel to instantly generate file links.[m[41m[m
+Script.py:3: trailing whitespace.
+[32m+[m[41m[m
+Script.py:4: trailing whitespace.
+[32m+[m[32mAdd me to your channel to instantly generate links for any downloadable media. Once received, I will automatically attach appropriate buttons to the post containing the URL.</i>\n\n<blockquote><a href=https://t.me/{}?startchannel&admin=post_messages+edit_messages+delete_messages>➜ 𝖠𝖽𝖽 𝖳𝗈 𝖢𝗁𝖺𝗇𝗇𝖾𝗅</a></blockquote>"""[m[41m[m
+Script.py:5: trailing whitespace.
+[32m+[m[41m[m
+Script.py:6: trailing whitespace.
+[32m+[m[32m    RESTART_TXT = """[m[41m[m
+Script.py:7: trailing whitespace.
+[32m+[m[32m<b>Bᴏᴛ Rᴇsᴛᴀʀᴛᴇᴅ ![m[41m[m
+Script.py:8: trailing whitespace.
+[32m+[m[41m[m
+Script.py:9: trailing whitespace.
+[32m+[m[32m📅 Dᴀᴛᴇ : <code>{}</code>[m[41m[m
+Script.py:10: trailing whitespace.
+[32m+[m[32m⏰ Tɪᴍᴇ : <code>{}</code>[m[41m[m
+Script.py:11: trailing whitespace.
+[32m+[m[32m🌐 Tɪᴍᴇᴢᴏɴᴇ : <code>Asia/Dhaka</code>[m[41m[m
+Script.py:12: trailing whitespace.
+[32m+[m[32m🛠️ Bᴜɪʟᴅ Sᴛᴀᴛᴜs: <code>v4.6.00 [ Sᴛᴀʙʟᴇ ]</code></b>"""[m[41m[m
+Script.py:13: trailing whitespace.
+[32m+[m[41m[m
+Script.py:14: trailing whitespace.
+[32m+[m[32m    HELP_TXT = """<b>ʏᴏᴜ ᴅᴏɴ'ᴛ ɴᴇᴇᴅ ᴍᴀɴʏ ᴄᴏᴍᴍᴇɴᴛs ᴛᴏ ᴜsᴇ ᴛʜɪs ʙᴏᴛ \n\nᴊᴜsᴛ sᴇɴᴅ ᴍᴇ ғɪʟᴇs ᴀɴᴅ I ᴡɪʟʟ ɢɪᴠᴇ ʏᴏᴜ ᴅɪʀᴇᴄᴛ ʙᴏᴡɴʟᴏᴀᴅ & sᴛʀᴇᴀᴍɪɴɢ ʟɪɴᴋ\n\nᴀʟsᴏ ʏᴏᴜ ᴄᴀɴ ᴜsᴇ ᴍᴇ ɪɴ ʏᴏᴜʀ ᴄʜᴀɴɴᴇʟ ᴊᴜsᴛ ᴀᴅᴅ ᴍᴇ ᴀɴᴅ ᴍᴀᴋᴇ ᴍᴇ ᴀᴅᴍɪɴ ᴀɴᴅ sᴇᴇ ᴍʏ ᴘᴏᴡᴇʀ 💥\n\nғᴏʀ ᴍᴏʀᴇ, ᴜꜱᴇ /help ᴄᴏᴍᴍᴀɴᴅ\nᴍᴏʀᴇ, ᴜꜱᴇ /about ᴄᴏᴍᴍᴀɴᴅ</b>"""[m[41m[m
+Script.py:15: trailing whitespace.
+[32m+[m[41m    [m
+Script.py:16: trailing whitespace.
+[32m+[m[32m    ADMIN_CMD_TXT = """<b>[m[41m[m
+Script.py:17: trailing whitespace.
+[32m+[m[41m    [m
+Script.py:18: trailing whitespace.
+[32m+[m[32mOlay aman vishwakarma ne add Kiya hai[m[41m [m
+Script.py:19: trailing whitespace.
+[32m+[m[41m  [m
+Script.py:20: trailing whitespace.
+[32m+[m[32m# Admin Only Commands 👑[m[41m  [m
+Script.py:21: trailing whitespace.
+[32m+[m[32m/ban - Ban a user/channel [FOR ADMINS USE ONLY][m[41m  [m
+Script.py:22: trailing whitespace.
+[32m+[m[32m/unban - Unban a user/channel [FOR ADMINS USE ONLY][m[41m  [m
+Script.py:23: trailing whitespace.
+[32m+[m[32m/broadcast - Send broadcast message [FOR ADMINS USE ONLY][m[41m  [m
+Script.py:24: trailing whitespace.
+[32m+[m[32m/pin_broadcast - Pin broadcast message [FOR ADMINS USE ONLY][m[41m  [m
+Script.py:25: trailing whitespace.
+[32m+[m[32m/restart - Restart the bot [FOR ADMINS USE ONLY][m[41m  [m
+Script.py:26: trailing whitespace.
+[32m+[m[32m/stats - Show bot statistics [FOR ADMINS USE ONLY][m[41m  [m
+Script.py:27: trailing whitespace.
+[32m+[m[32m/blocked - List of blocked users [FOR ADMINS USE ONLY][m[41m  [m
+Script.py:28: trailing whitespace.
+[32m+[m[32m/verified_users - List of verified users [FOR ADMINS USE ONLY][m[41m  [m
+Script.py:29: trailing whitespace.
+[32m+[m[41m[m
+Script.py:30: trailing whitespace.
+[32m+[m[32m# Premium Control 💎[m[41m  [m
+Script.py:31: trailing whitespace.
+[32m+[m[32m/add_premium - Grant premium access to a user [ADMINS ONLY][m[41m  [m
+Script.py:32: trailing whitespace.
+[32m+[m[32m/remove_premium - Remove premium access [ADMINS ONLY][m[41m[m
+Script.py:33: trailing whitespace.
+[32m+[m[32m/premium_user - All premium user [ADMINS ONLY]</b>"""[m[41m[m
+Script.py:34: trailing whitespace.
+[32m+[m[41m[m
+Script.py:35: trailing whitespace.
+[32m+[m[32m    HELP2_TXT = """<b>Hᴏᴡ ᴛᴏ Uꜱᴇ Fɪʟᴇ ᴛᴏ Lɪɴᴋ Bᴏᴛ[m[41m[m
+Script.py:36: trailing whitespace.
+[32m+[m[41m[m
+Script.py:37: trailing whitespace.
+[32m+[m[32mBᴀꜱɪᴄ Uꜱᴀɢᴇ:[m[41m[m
+Script.py:38: trailing whitespace.
+[32m+[m[32m• Sᴇɴᴅ ᴀɴʏ ғɪʟᴇ ᴏʀ ᴍᴇᴅɪᴀ ғʀᴏᴍ Tᴇʟᴇɢʀᴀᴍ[m[41m[m
+Script.py:39: trailing whitespace.
+[32m+[m[32m• Bᴏᴛ ᴡɪʟʟ ɢᴇɴᴇʀᴀᴛᴇ ᴘᴇʀᴍᴀɴᴇɴᴛ ᴅᴏᴡɴʟᴏᴀᴅ ᴀɴᴅ ꜱᴛʀᴇᴀᴍ ʟɪɴᴋꜱ[m[41m[m
+Script.py:40: trailing whitespace.
+[32m+[m[32m• Uꜱᴇ ᴛʜᴇꜱᴇ ʟɪɴᴋꜱ ᴛᴏ ᴅᴏᴡɴʟᴏᴀᴅ ᴏʀ ꜱᴛʀᴇᴀᴍ ᴄᴏɴᴛᴇɴᴛ ᴛʜʀᴏᴜɢʜ ᴏᴜʀ ꜱᴇʀᴠᴇʀꜱ[m[41m[m
+Script.py:41: trailing whitespace.
+[32m+[m[32m• Fᴏʀ ꜱᴛʀᴇᴀᴍɪɴɢ, ᴘᴀꜱᴛᴇ ᴛʜᴇ ᴘʀᴏᴠɪᴅᴇᴅ ʟɪɴᴋ ɪɴ ᴀɴʏ ᴠɪᴅᴇᴏ ᴘʟᴀʏᴇʀ[m[41m[m
+Script.py:42: trailing whitespace.
+[32m+[m[41m[m
+Script.py:43: trailing whitespace.
+[32m+[m[32mKᴇʏ Fᴇᴀᴛᴜʀᴇꜱ:[m[41m[m
+Script.py:44: trailing whitespace.
+[32m+[m[32m• Pᴇʀᴍᴀɴᴇɴᴛ ʟɪɴᴋ ɢᴇɴᴇʀᴀᴛɪᴏɴ[m[41m[m
+Script.py:45: trailing whitespace.
+[32m+[m[32m• Dɪʀᴇᴄᴛ ᴅᴏᴡɴʟᴏᴀᴅ ꜱᴜᴘᴘᴏʀᴛ[m[41m [m
+Script.py:46: trailing whitespace.
+[32m+[m[32m• Vɪᴅᴇᴏ ꜱᴛʀᴇᴀᴍɪɴɢ ᴄᴀᴘᴀʙɪʟɪᴛʏ[m[41m[m
+Script.py:47: trailing whitespace.
+[32m+[m[32m• Cʜᴀɴɴᴇʟ ꜱᴜᴘᴘᴏʀᴛ (Aᴅᴅ ʙᴏᴛ ᴀꜱ ᴀᴅᴍɪɴ)[m[41m[m
+Script.py:48: trailing whitespace.
+[32m+[m[32m• Cᴜꜱᴛᴏᴍ ꜱʜᴏʀᴛᴇɴᴇʀ ɪɴᴛᴇɢʀᴀᴛɪᴏɴ[m[41m[m
+Script.py:49: trailing whitespace.
+[32m+[m[32m• Uɴʟɪᴍɪᴛᴇᴅ ғɪʟᴇ ꜱɪᴢᴇ ꜱᴜᴘᴘᴏʀᴛ[m[41m[m
+Script.py:50: trailing whitespace.
+[32m+[m[41m[m
+Script.py:51: trailing whitespace.
+[32m+[m[32mCʜᴀɴɴᴇʟ Uꜱᴀɢᴇ:[m[41m[m
+Script.py:52: trailing whitespace.
+[32m+[m[32m𝟷. Aᴅᴅ ʙᴏᴛ ᴀꜱ ᴀᴅᴍɪɴ ᴛᴏ ʏᴏᴜʀ ᴄʜᴀɴɴᴇʟ[m[41m[m
+Script.py:53: trailing whitespace.
+[32m+[m[32m𝟸. Bᴏᴛ ᴡɪʟʟ ᴀᴜᴛᴏᴍᴀᴛɪᴄᴀʟʟʏ ᴘʀᴏᴄᴇꜱꜱ ғɪʟᴇꜱ[m[41m[m
+Script.py:54: trailing whitespace.
+[32m+[m[32m𝟹. Lɪɴᴋꜱ ᴡɪʟʟ ʙᴇ ɢᴇɴᴇʀᴀᴛᴇᴅ ғᴏʀ ᴀʟʟ ᴍᴇᴅɪᴀ[m[41m[m
+Script.py:55: trailing whitespace.
+[32m+[m[41m[m
+Script.py:56: trailing whitespace.
+[32m+[m[32m⚠️ Iᴍᴘᴏʀᴛᴀɴᴛ Nᴏᴛᴇꜱ:[m[41m[m
+Script.py:57: trailing whitespace.
+[32m+[m[32m• Aʟʟ ʟɪɴᴋꜱ ᴀʀᴇ ᴘᴇʀᴍᴀɴᴇɴᴛ ᴀɴᴅ ᴡᴏɴ'ᴛ ᴇxᴘɪʀᴇ[m[41m[m
+Script.py:58: trailing whitespace.
+[32m+[m[32m• Sʜᴀʀɪɴɢ ɪɴᴀᴘᴘʀᴏᴘʀɪᴀᴛᴇ ᴄᴏɴᴛᴇɴᴛ ᴡɪʟʟ ʀᴇꜱᴜʟᴛ ɪɴ ᴘᴇʀᴍᴀɴᴇɴᴛ ʙᴀɴ[m[41m[m
+Script.py:59: trailing whitespace.
+[32m+[m[32m• Rᴇᴘᴏʀᴛ ᴀɴʏ ɪꜱꜱᴜᴇꜱ ᴛᴏ ᴏᴜʀ ꜱᴜᴘᴘᴏʀᴛ ᴛᴇᴀᴍ[m[41m[m
+Script.py:60: trailing whitespace.
+[32m+[m[41m[m
+Script.py:61: trailing whitespace.
+[32m+[m[32m🔞 ᴀᴅᴜʟᴛ ᴄᴏɴᴛᴇɴᴛ sᴛʀɪᴄᴛʟʏ ᴘʀᴏʜɪʙɪᴛᴇᴅ.[m[41m[m
+Script.py:62: trailing whitespace.
+[32m+[m[41m[m
+Script.py:63: trailing whitespace.
+[32m+[m[32m📮 Hᴇʟᴘ & Sᴜᴘᴘᴏʀᴛ:[m[41m[m
+Script.py:64: trailing whitespace.
+[32m+[m[32m• Uᴘᴅᴀᴛᴇꜱ: https://t.me/+XrMOQK56bTgwZWNl[m[41m[m
+Script.py:65: trailing whitespace.
+[32m+[m[32m• Sᴜᴘᴘᴏʀᴛ: https://t.me/+XrMOQK56bTgwZWNl[m[41m[m
+Script.py:66: trailing whitespace.
+[32m+[m[41m[m
+Script.py:67: trailing whitespace.
+[32m+[m[32m <u><i>ʀᴇᴘᴏʀᴛ ʙᴜɢs ᴛᴏ  <a href='https://t.me/urtohi'>Owner</a></u></i></b>"""[m[41m[m
+Script.py:68: trailing whitespace.
+[32m+[m[41m[m
+Script.py:69: trailing whitespace.
+[32m+[m[32m    CAPTION = """🎬 <i><a href='{}'>{}</a></i>"""[m[41m[m
+Script.py:70: trailing whitespace.
+[32m+[m[41m    [m
+Script.py:71: trailing whitespace.
+[32m+[m[32m    LOG_TEXT = """<b>#NewUser {}[m[41m[m
+Script.py:72: trailing whitespace.
+[32m+[m[41m    [m
+Script.py:73: trailing whitespace.
+[32m+[m[32mID - <code>{}</code>[m[41m[m
+Script.py:74: trailing whitespace.
+[32m+[m[32mNᴀᴍᴇ - {}</b>"""[m[41m[m
+Script.py:75: trailing whitespace.
+[32m+[m[41m[m
+Script.py:76: trailing whitespace.
+[32m+[m[32m    ABOUT_TXT = """<b>╔══❰ {} ❱═════❍[m[41m[m
+Script.py:77: trailing whitespace.
+[32m+[m[32m║╭━━━━━━━━━━━━━━━━━━➣[m[41m[m
+Script.py:78: trailing whitespace.
+[32m+[m[32m║┣⪼🤖ᴍʏ ɴᴀᴍᴇ : {}[m[41m[m
+Script.py:79: trailing whitespace.
+[32m+[m[32m║┣⪼👦Owner : <a href='https://t.me/urtohi'>@urtohi</a>[m[41m[m
+Script.py:80: trailing whitespace.
+[32m+[m[32m║┣⪼❣️ᴜᴘᴅᴀᴛᴇ : <a href='https://t.me/+XrMOQK56bTgwZWNl'>ᴄʟᴏᴜᴅ-ᴜᴘᴅᴀᴛᴇ!</a>[m[41m[m
+Script.py:81: trailing whitespace.
+[32m+[m[32m║┣⪼⏲️ʙᴏᴛ ᴜᴘᴛɪᴍᴇ :- {}[m[41m[m
+Script.py:82: trailing whitespace.
+[32m+[m[32m║┣⪼📡Hᴏsᴛᴇᴅ ᴏɴ : ʀᴇɴᴅᴇʀ+vercel[m[41m[m
+Script.py:83: trailing whitespace.
+[32m+[m[32m║┣⪼🗣️ʟᴀɴɢᴜᴀɢᴇ : ᴘʏᴛʜᴏɴ[m[41m [m
+Script.py:84: trailing whitespace.
+[32m+[m[32m║┣⪼📚ʟɪʙʀᴀʀʏ : ᴘʏʀᴏɢʀᴀᴍ[m[41m[m
+Script.py:85: trailing whitespace.
+[32m+[m[32m║┣⪼🗒️ᴠᴇʀsɪᴏɴ : {} [sᴛᴀʙʟᴇ][m[41m[m
+Script.py:86: trailing whitespace.
+[32m+[m[32m║╰━━━━━━━━━━━━━━━➣[m[41m[m
+Script.py:87: trailing whitespace.
+[32m+[m[32m╚══════════════════❍ </b>"""[m[41m[m
+Script.py:88: trailing whitespace.
+[32m+[m[41m[m
+Script.py:89: trailing whitespace.
+[32m+[m[32m    AUTH_TXT = """<i><b>Dᴇᴀʀ {}!\n\nPʟᴇᴀsᴇ ᴊᴏɪɴ ᴏᴜʀ ᴜᴘᴅᴀᴛᴇs ᴄʜᴀɴɴᴇʟ ᴛᴏ ᴜsᴇ ᴍᴇ ! 😊\n\nDᴜᴇ ᴛᴏ sᴇʀᴠᴇʀ ᴏᴠᴇʀʟᴏᴀᴅ, ᴏɴʟʏ ᴏᴜʀ ᴄʜᴀɴɴᴇʟ sᴜʙsᴄʀɪʙᴇʀs ᴄᴀɴ ᴜsᴇ ᴛʜɪs ʙᴏᴛ !</b></i>"""[m[41m[m
+Script.py:90: trailing whitespace.
+[32m+[m[41m    [m
+Script.py:91: trailing whitespace.
+[32m+[m[32m    CAPTION_TXT = """[m[41m[m
+Script.py:92: trailing whitespace.
+[32m+[m[32m<i><u>𝗬𝗼𝘂𝗿 𝗟𝗶𝗻𝗸 𝗚𝗲𝗻𝗲𝗿𝗮𝘁𝗲𝗱 !</u></i>[m[41m[m
+Script.py:93: trailing whitespace.
+[32m+[m[41m[m
+Script.py:94: trailing whitespace.
+[32m+[m[32m<b>📧 ꜰɪʟᴇ ɴᴀᴍᴇ :- </b> <i><a href={}>{}</a></i>[m[41m[m
+Script.py:95: trailing whitespace.
+[32m+[m[41m[m
+Script.py:96: trailing whitespace.
+[32m+[m[32m<b>📦 ꜰɪʟᴇ sɪᴢᴇ :- </b> <i>{}</i>[m[41m[m
+Script.py:97: trailing whitespace.
+[32m+[m[41m[m
+Script.py:98: trailing whitespace.
+[32m+[m[32m<b><u><i>Tap To Copy Link 👇</u></i></b>[m[41m[m
+Script.py:99: trailing whitespace.
+[32m+[m[41m[m
+Script.py:100: trailing whitespace.
+[32m+[m[32m{}[m[41m[m
+Script.py:101: trailing whitespace.
+[32m+[m[41m[m
+Script.py:102: trailing whitespace.
+[32m+[m[32m<b>🚸 Nᴏᴛᴇ : LINK WON'T EXPIRE TILL I DELETE 🤡</b>"""[m[41m[m
+Script.py:103: trailing whitespace.
+[32m+[m[41m[m
+Script.py:104: trailing whitespace.
+[32m+[m[32m    VERIFICATION_TEXT = """<b>👋 ʜᴇʏ {},[m[41m[m
+Script.py:105: trailing whitespace.
+[32m+[m[41m[m
+Script.py:106: trailing whitespace.
+[32m+[m[32m📌 <u>ʏᴏᴜ ᴀʀᴇ ɴᴏᴛ ᴠᴇʀɪꜰɪᴇᴅ ᴛᴏᴅᴀʏ, ᴛᴀᴘ ᴏɴ ᴛʜᴇ ᴠᴇʀɪꜰʏ ʟɪɴᴋ & ɢᴇᴛ ᴜɴʟɪᴍɪᴛᴇᴅ ᴀᴄᴄᴇss ꜰᴏʀ ɴᴇxᴛ ꜰᴜʟʟ ᴅᴀʏ.</u>[m[41m[m
+Script.py:107: trailing whitespace.
+[32m+[m[41m[m
+Script.py:108: trailing whitespace.
+[32m+[m[32m<blockquote>ɪꜰ ʏᴏᴜ ᴡᴀɴᴛ ᴅɪʀᴇᴄᴛ ꜰɪʟᴇs ᴛʜᴇɴ ʏᴏᴜ ᴄᴀɴ ᴛᴀᴋᴇ ᴘʀᴇᴍɪᴜᴍ sᴇʀᴠɪᴄᴇ (ɴᴏ ɴᴇᴇᴅ ᴛᴏ ᴠᴇʀɪꜰʏ)</blockquote>\n\n💶 ꜱᴇɴᴅ /plan ᴛᴏ ʙᴜʏ ꜱᴜʙꜱᴄʀɪᴘᴛɪᴏɴ</b>"""[m[41m[m
+Script.py:109: trailing whitespace.
+[32m+[m[41m    [m
+Script.py:110: trailing whitespace.
+[32m+[m[32m    VERIFIED_COMPLETE_TEXT = """<b>👋 ʜᴇʏ {},[m[41m[m
+Script.py:111: trailing whitespace.
+[32m+[m[41m[m
+Script.py:112: trailing whitespace.
+[32m+[m[32mʏᴏᴜ ᴀʀᴇ ɴᴏᴡ ᴠᴇʀɪꜰɪᴇᴅ ꜰᴏʀ ᴛᴏᴅᴀʏ ☺️.[m[41m[m
+Script.py:113: trailing whitespace.
+[32m+[m[32mᴇɴᴊᴏʏ ᴜɴʟɪᴍɪᴛᴇᴅ ᴍᴏᴠɪᴇs ᴏʀ sᴇʀɪᴇs ʟɪɴᴋs 💥.[m[41m[m
+Script.py:114: trailing whitespace.
+[32m+[m[41m[m
+Script.py:115: trailing whitespace.
+[32m+[m[32m<blockquote>ɪꜰ ʏᴏᴜ ᴡᴀɴᴛ ᴅɪʀᴇᴄᴛ ꜰɪʟᴇs ᴛʜᴇɴ ʏᴏᴜ ᴄᴀɴ ᴛᴀᴋᴇ ᴘʀᴇᴍɪᴜᴍ sᴇʀᴠɪᴄᴇ (ɴᴏ ɴᴇᴇᴅ ᴛᴏ ᴠᴇʀɪꜰʏ)</blockquote></b>"""[m[41m[m
+Script.py:116: trailing whitespace.
+[32m+[m[41m    [m
+Script.py:117: trailing whitespace.
+[32m+[m[32m    VERIFIED_LOG_TEXT = """<b><u>☄ ᴜsᴇʀ ᴠᴇʀɪꜰɪᴇᴅ sᴜᴄᴄᴇssꜰᴜʟʟʏ ☄</u>[m[41m[m
+Script.py:118: trailing whitespace.
+[32m+[m[41m[m
+Script.py:119: trailing whitespace.
+[32m+[m[32m⚡️ ɴᴀᴍᴇ:- {} [ <code>{}</code> ][m[41m [m
+Script.py:120: trailing whitespace.
+[32m+[m[32m📆 ᴅᴀᴛᴇ:- <code>{} </code></b>[m[41m[m
+Script.py:121: trailing whitespace.
+[32m+[m[41m[m
+Script.py:122: trailing whitespace.
+[32m+[m[32m#verified_completed"""[m[41m[m
+Script.py:123: trailing whitespace.
+[32m+[m[41m    [m
+Script.py:124: trailing whitespace.
+[32m+[m[32m    CHECK_PLAN_TXT = """<b>👋 ʜᴇʏ {}[m[41m[m
+Script.py:125: trailing whitespace.
+[32m+[m[41m    [m
+Script.py:126: trailing whitespace.
+[32m+[m[32m<blockquote>🎖️ᴀᴠᴀɪʟᴀʙʟᴇ ᴘʀᴇᴍɪᴜᴍ ᴘʟᴀɴꜱ :</blockquote>[m[41m[m
+Script.py:127: trailing whitespace.
+[32m+[m[41m[m
+Script.py:128: trailing whitespace.
+[32m+[m[32m ❏ 80 tk    ➠    𝟶𝟷 ᴍᴏɴᴛʜ[m[41m[m
+Script.py:129: trailing whitespace.
+[32m+[m[32m ❏ 199 tk    ➠    𝟶𝟹 ᴍᴏɴᴛʜ[m[41m[m
+Script.py:130: trailing whitespace.
+[32m+[m[32m ❏ 599 tk    ➠    𝟷𝟸 ᴍᴏɴᴛʜ[m[41m[m
+Script.py:131: trailing whitespace.
+[32m+[m[41m[m
+Script.py:132: trailing whitespace.
+[32m+[m[32m🆔 Pay ➩ <code>.......</code> [+8801613203810][m[41m[m
+Script.py:133: trailing whitespace.
+[32m+[m[41m [m
+Script.py:134: trailing whitespace.
+[32m+[m[32m⛽️ ᴄʜᴇᴄᴋ ʏᴏᴜʀ ᴀᴄᴛɪᴠᴇ ᴘʟᴀɴ: /myplan[m[41m[m
+Script.py:135: trailing whitespace.
+[32m+[m[41m[m
+Script.py:136: trailing whitespace.
+[32m+[m[32m🏷️ <a href='https://t.me/Hayashi_Ryu'>ᴘʀᴇᴍɪᴜᴍ ᴘʀᴏᴏꜰ</a>[m[41m[m
+Script.py:137: trailing whitespace.
+[32m+[m[41m[m
+Script.py:138: trailing whitespace.
+[32m+[m[32m‼️ ᴍᴜsᴛ sᴇɴᴅ sᴄʀᴇᴇɴsʜᴏᴛ ᴀғᴛᴇʀ ᴘᴀʏᴍᴇɴᴛ.[m[41m[m
+Script.py:139: trailing whitespace.
+[32m+[m[32m‼️ ɢɪᴠᴇ ᴜꜱ ꜱᴏᴍᴇᴛɪᴍᴇ ᴛᴏ ᴀᴅᴅ ʏᴏᴜ ɪɴ ᴘʀᴇᴍɪᴜᴍ ʟɪꜱᴛ.[m[41m[m
+Script.py:140: trailing whitespace.
+[32m+[m[32m</b>"""[m[41m[m
+Script.py:141: trailing whitespace.
+[32m+[m[41m    [m
+Script.py:142: trailing whitespace.
+[32m+[m[32m    PREMIUM_TEXT = """<b>👋 ʜᴇʏ {}[m[41m[m
+Script.py:143: trailing whitespace.
+[32m+[m[41m[m
+Script.py:144: trailing whitespace.
+[32m+[m[32m<blockquote>🎁 ᴘʀᴇᴍɪᴜᴍ ғᴇᴀᴛᴜʀᴇ ʙᴇɴɪꜰɪᴛꜱ:</blockquote>[m[41m[m
+Script.py:145: trailing whitespace.
+[32m+[m[41m[m
+Script.py:146: trailing whitespace.
+[32m+[m[32m❏ ɴᴏ ɴᴇᴇᴅ ᴛᴏ ᴏᴘᴇɴ ʟɪɴᴋꜱ[m[41m[m
+Script.py:147: trailing whitespace.
+[32m+[m[32m❏ ɴᴏ ɴᴇᴇᴅ ᴛᴏ ᴠᴇʀɪғʏ[m[41m[m
+Script.py:148: trailing whitespace.
+[32m+[m[32m❏ ɢᴇᴛ ᴅɪʀᴇᴄᴛ ʟɪɴᴋs[m[41m   [m
+Script.py:149: trailing whitespace.
+[32m+[m[32m❏ ᴀᴅ-ғʀᴇᴇ ᴇxᴘᴇʀɪᴇɴᴄᴇ[m[41m [m
+Script.py:150: trailing whitespace.
+[32m+[m[32m❏ ʜɪɢʜ-sᴘᴇᴇᴅ ᴅᴏᴡɴʟᴏᴀᴅ ʟɪɴᴋ[m[41m                         [m
+Script.py:151: trailing whitespace.
+[32m+[m[32m❏ ᴍᴜʟᴛɪ-ᴘʟᴀʏᴇʀ sᴛʀᴇᴀᴍɪɴɢ ʟɪɴᴋs[m[41m                       [m
+Script.py:152: trailing whitespace.
+[32m+[m[32m❏ ᴜɴʟɪᴍᴛᴇᴅ ғɪʟᴇs ɪɴ ᴀ ᴅᴀʏ[m[41m                                                   [m
+Script.py:153: trailing whitespace.
+[32m+[m[32m❏ ꜰᴜʟʟ ᴀᴅᴍɪɴ sᴜᴘᴘᴏʀᴛ[m[41m                              [m
+Script.py:154: trailing whitespace.
+[32m+[m[32m❏ ʀᴇǫᴜᴇsᴛ ᴡɪʟʟ ʙᴇ ᴄᴏᴍᴘʟᴇᴛᴇᴅ ɪɴ 𝟷ʜ [ ɪꜰ ᴀᴠᴀɪʟᴀʙʟᴇ ][m[41m[m
+Script.py:155: trailing whitespace.
+[32m+[m[41m[m
+Script.py:156: trailing whitespace.
+[32m+[m[32m⛽️ ᴄʜᴇᴄᴋ ʏᴏᴜʀ ᴀᴄᴛɪᴠᴇ ᴘʟᴀɴ: /myplan[m[41m[m
+Script.py:157: trailing whitespace.
+[32m+[m[32m</b>"""[m[41m[m
+bot.py:1: trailing whitespace.
+[32m+[m[32mimport os, sys, glob, pytz, asyncio, logging, importlib[m[41m[m
+bot.py:2: trailing whitespace.
+[32m+[m[32mfrom pathlib import Path[m[41m[m
+bot.py:3: trailing whitespace.
+[32m+[m[32mfrom pyrogram import idle[m[41m[m
+bot.py:4: trailing whitespace.
+[32m+[m[41m[m
+bot.py:5: trailing whitespace.
+[32m+[m[32m#Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+bot.py:6: trailing whitespace.
+[32m+[m[32m#This Repo Is By @BOT_OWNER26[m[41m [m
+bot.py:7: trailing whitespace.
+[32m+[m[32m# For Any Kind Of Error Ask Us In Support Group @AV_SUPPORT_GROUP[m[41m[m
+bot.py:8: trailing whitespace.
+[32m+[m[41m[m
+bot.py:9: trailing whitespace.
+[32m+[m[32mlogging.basicConfig([m[41m[m
+bot.py:10: trailing whitespace.
+[32m+[m[32m    level=logging.INFO,[m[41m[m
+bot.py:11: trailing whitespace.
+[32m+[m[32m    format="%(asctime)s - %(name)s - %(levelname)s - %(message)s"[m[41m[m
+bot.py:12: trailing whitespace.
+[32m+[m[32m)[m[41m[m
+bot.py:13: trailing whitespace.
+[32m+[m[32mlogging.getLogger("aiohttp").setLevel(logging.ERROR)[m[41m[m
+bot.py:14: trailing whitespace.
+[32m+[m[32mlogging.getLogger("pyrogram").setLevel(logging.ERROR)[m[41m[m
+bot.py:15: trailing whitespace.
+[32m+[m[32mlogging.getLogger("aiohttp.web").setLevel(logging.ERROR)[m[41m[m
+bot.py:16: trailing whitespace.
+[32m+[m[41m [m
+bot.py:17: trailing whitespace.
+[32m+[m[32mfrom info import *[m[41m[m
+bot.py:18: trailing whitespace.
+[32m+[m[32mfrom motor.motor_asyncio import AsyncIOMotorClient[m[41m[m
+bot.py:19: trailing whitespace.
+[32m+[m[32mfrom leader import wait_for_leadership, hold_leadership[m[41m[m
+bot.py:20: trailing whitespace.
+[32m+[m[32m_missing = [n for n, v in (("API_ID", API_ID), ("API_HASH", API_HASH), ("BOT_TOKEN", BOT_TOKEN), ("DATABASE_URI", DB_URL)) if not v][m[41m[m
+bot.py:21: trailing whitespace.
+[32m+[m[32mif _missing:[m[41m[m
+bot.py:22: trailing whitespace.
+[32m+[m[32m    sys.exit("Missing required environment variables: " + ", ".join(_missing))[m[41m[m
+bot.py:23: trailing whitespace.
+[32m+[m[32mfrom typing import Union, Optional, AsyncGenerator[m[41m[m
+bot.py:24: trailing whitespace.
+[32m+[m[32mfrom Script import script[m[41m [m
+bot.py:25: trailing whitespace.
+[32m+[m[32mfrom datetime import date, datetime[m[41m [m
+bot.py:26: trailing whitespace.
+[32m+[m[32mfrom aiohttp import web[m[41m[m
+bot.py:27: trailing whitespace.
+[32m+[m[32mfrom web import web_server, check_expired_premium[m[41m[m
+bot.py:28: trailing whitespace.
+[32m+[m[32mfrom web.server import Webavbot[m[41m[m
+bot.py:29: trailing whitespace.
+[32m+[m[32mfrom utils import temp, ping_server[m[41m[m
+bot.py:30: trailing whitespace.
+[32m+[m[32mfrom web.server.clients import initialize_clients[m[41m[m
+bot.py:31: trailing whitespace.
+[32m+[m[41m[m
+bot.py:32: trailing whitespace.
+[32m+[m[32m#Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+bot.py:33: trailing whitespace.
+[32m+[m[32m#This Repo Is By @BOT_OWNER26[m[41m [m
+bot.py:34: trailing whitespace.
+[32m+[m[32m# For Any Kind Of Error Ask Us In Support Group @AV_SUPPORT_GROUP[m[41m[m
+bot.py:35: trailing whitespace.
+[32m+[m[41m[m
+bot.py:36: trailing whitespace.
+[32m+[m[32mppath = "plugins/*.py"[m[41m[m
+bot.py:37: trailing whitespace.
+[32m+[m[32mfiles = glob.glob(ppath)[m[41m[m
+bot.py:38: trailing whitespace.
+[32m+[m[32mloop = asyncio.get_event_loop()[m[41m[m
+bot.py:39: trailing whitespace.
+[32m+[m[41m[m
+bot.py:40: trailing whitespace.
+[32m+[m[32masync def wait_as_standby():[m[41m[m
+bot.py:41: trailing whitespace.
+[32m+[m[32m    # Listen on the port while waiting, so Render and the status check see this node.[m[41m[m
+bot.py:42: trailing whitespace.
+[32m+[m[32m    async def health(_):[m[41m[m
+bot.py:43: trailing whitespace.
+[32m+[m[32m        return web.json_response({"status": "ok", "role": INSTANCE_ROLE, "id": INSTANCE_ID, "active": False})[m[41m[m
+bot.py:44: trailing whitespace.
+[32m+[m[32m    app = web.Application()[m[41m[m
+bot.py:45: trailing whitespace.
+[32m+[m[32m    app.router.add_get("/health", health)[m[41m[m
+bot.py:46: trailing whitespace.
+[32m+[m[32m    runner = web.AppRunner(app)[m[41m[m
+bot.py:47: trailing whitespace.
+[32m+[m[32m    await runner.setup()[m[41m[m
+bot.py:48: trailing whitespace.
+[32m+[m[32m    await web.TCPSite(runner, "0.0.0.0", PORT).start()[m[41m[m
+bot.py:49: trailing whitespace.
+[32m+[m[32m    col = AsyncIOMotorClient(DB_URL)[DB_NAME]["cluster"][m[41m[m
+bot.py:50: trailing whitespace.
+[32m+[m[32m    await wait_for_leadership(col, INSTANCE_ID)[m[41m[m
+bot.py:51: trailing whitespace.
+[32m+[m[32m    await runner.cleanup()[m[41m[m
+bot.py:52: trailing whitespace.
+[32m+[m[41m[m
+bot.py:53: trailing whitespace.
+[32m+[m[32m    def lost():[m[41m[m
+bot.py:54: trailing whitespace.
+[32m+[m[32m        logging.warning("No longer the active command server; restarting")[m[41m[m
+bot.py:55: trailing whitespace.
+[32m+[m[32m        os._exit(1)  # Render restarts the service, which returns to standby[m[41m[m
+bot.py:56: trailing whitespace.
+[32m+[m[41m[m
+bot.py:57: trailing whitespace.
+[32m+[m[32m    asyncio.get_running_loop().create_task(hold_leadership(col, INSTANCE_ID, lost))[m[41m[m
+bot.py:58: trailing whitespace.
+[32m+[m[41m[m
+bot.py:59: trailing whitespace.
+[32m+[m[41m[m
+bot.py:60: trailing whitespace.
+[32m+[m[32masync def start():[m[41m[m
+bot.py:61: trailing whitespace.
+[32m+[m[32m    if IS_PRIMARY:[m[41m[m
+bot.py:62: trailing whitespace.
+[32m+[m[32m        await wait_as_standby()[m[41m[m
+bot.py:63: trailing whitespace.
+[32m+[m[32m    await Webavbot.start()  # only after this node is allowed to connect[m[41m[m
+bot.py:64: trailing whitespace.
+[32m+[m[32m    print('\n')[m[41m[m
+bot.py:65: trailing whitespace.
+[32m+[m[32m    print('Initalizing Your Bot')[m[41m[m
+bot.py:66: trailing whitespace.
+[32m+[m[32m    bot_info = await Webavbot.get_me()[m[41m[m
+bot.py:67: trailing whitespace.
+[32m+[m[32m    await initialize_clients()[m[41m[m
+bot.py:68: trailing whitespace.
+[32m+[m[32m    for name in files:[m[41m[m
+bot.py:69: trailing whitespace.
+[32m+[m[32m        with open(name) as a:[m[41m[m
+bot.py:70: trailing whitespace.
+[32m+[m[32m            patt = Path(a.name)[m[41m[m
+bot.py:71: trailing whitespace.
+[32m+[m[32m            plugin_name = patt.stem.replace(".py", "")[m[41m[m
+bot.py:72: trailing whitespace.
+[32m+[m[32m            plugins_dir = Path(f"plugins/{plugin_name}.py")[m[41m[m
+bot.py:73: trailing whitespace.
+[32m+[m[32m            import_path = "plugins.{}".format(plugin_name)[m[41m[m
+bot.py:74: trailing whitespace.
+[32m+[m[32m            spec = importlib.util.spec_from_file_location(import_path, plugins_dir)[m[41m[m
+bot.py:75: trailing whitespace.
+[32m+[m[32m            load = importlib.util.module_from_spec(spec)[m[41m[m
+bot.py:76: trailing whitespace.
+[32m+[m[32m            spec.loader.exec_module(load)[m[41m[m
+bot.py:77: trailing whitespace.
+[32m+[m[32m            sys.modules["plugins." + plugin_name] = load[m[41m[m
+bot.py:78: trailing whitespace.
+[32m+[m[32m            print("Imported => " + plugin_name)[m[41m[m
+bot.py:79: trailing whitespace.
+[32m+[m[41m[m
+bot.py:80: trailing whitespace.
+[32m+[m[32m#Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+bot.py:81: trailing whitespace.
+[32m+[m[32m#This Repo Is By @BOT_OWNER26[m[41m [m
+bot.py:82: trailing whitespace.
+[32m+[m[32m# For Any Kind Of Error Ask Us In Support Group @AV_SUPPORT_GROUP[m[41m[m
+bot.py:83: trailing whitespace.
+[32m+[m[41m    [m
+bot.py:84: trailing whitespace.
+[32m+[m[32m    if ON_HEROKU and IS_PRIMARY:[m[41m[m
+bot.py:85: trailing whitespace.
+[32m+[m[32m        asyncio.create_task(ping_server())[m[41m[m
+bot.py:86: trailing whitespace.
+[32m+[m[32m    me = await Webavbot.get_me()[m[41m[m
+bot.py:87: trailing whitespace.
+[32m+[m[32m    temp.BOT = Webavbot[m[41m[m
+bot.py:88: trailing whitespace.
+[32m+[m[32m    temp.ME = me.id[m[41m[m
+bot.py:89: trailing whitespace.
+[32m+[m[32m    temp.U_NAME = me.username[m[41m[m
+bot.py:90: trailing whitespace.
+[32m+[m[32m    temp.B_NAME = me.first_name[m[41m[m
+bot.py:91: trailing whitespace.
+[32m+[m[32m    tz = pytz.timezone('Asia/Dhaka')[m[41m[m
+bot.py:92: trailing whitespace.
+[32m+[m[32m    today = date.today()[m[41m[m
+bot.py:93: trailing whitespace.
+[32m+[m[32m    now = datetime.now(tz)[m[41m[m
+bot.py:94: trailing whitespace.
+[32m+[m[32m    time = now.strftime("%H:%M:%S %p")[m[41m[m
+bot.py:95: trailing whitespace.
+[32m+[m[32m    if IS_PRIMARY:[m[41m[m
+bot.py:96: trailing whitespace.
+[32m+[m[32m        Webavbot.loop.create_task(check_expired_premium(Webavbot))[m[41m[m
+bot.py:97: trailing whitespace.
+[32m+[m[32m        await Webavbot.send_message(chat_id=LOG_CHANNEL, text=script.RESTART_TXT.format(today, time))[m[41m[m
+bot.py:98: trailing whitespace.
+[32m+[m[32m        await Webavbot.send_message(chat_id=ADMINS[0] ,text='<b>ʙᴏᴛ ʀᴇsᴛᴀʀᴛᴇᴅ !!</b>')[m[41m[m
+bot.py:99: trailing whitespace.
+[32m+[m[32m        await Webavbot.send_message(chat_id=SUPPORT_GROUP, text=f"<b>{me.mention} ʀᴇsᴛᴀʀᴛᴇᴅ 🤖</b>")[m[41m[m
+bot.py:100: trailing whitespace.
+[32m+[m[32m    app = web.AppRunner(await web_server())[m[41m[m
+bot.py:101: trailing whitespace.
+[32m+[m[32m    await app.setup()[m[41m[m
+bot.py:102: trailing whitespace.
+[32m+[m[32m    bind_address = "0.0.0.0"[m[41m[m
+bot.py:103: trailing whitespace.
+[32m+[m[32m    await web.TCPSite(app, bind_address, PORT).start()[m[41m[m
+bot.py:104: trailing whitespace.
+[32m+[m[32m    await idle()[m[41m[m
+bot.py:105: trailing whitespace.
+[32m+[m[41m[m
+bot.py:106: trailing whitespace.
+[32m+[m[32m#Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+bot.py:107: trailing whitespace.
+[32m+[m[32m#This Repo Is By @BOT_OWNER26[m[41m [m
+bot.py:108: trailing whitespace.
+[32m+[m[32m# For Any Kind Of Error Ask Us In Support Group @AV_SUPPORT_GROUP[m[41m[m
+bot.py:109: trailing whitespace.
+[32m+[m[41m[m
+bot.py:110: trailing whitespace.
+[32m+[m[32mif __name__ == '__main__':[m[41m[m
+bot.py:111: trailing whitespace.
+[32m+[m[32m    try:[m[41m[m
+bot.py:112: trailing whitespace.
+[32m+[m[32m        loop.run_until_complete(start())[m[41m[m
+bot.py:113: trailing whitespace.
+[32m+[m[32m    except KeyboardInterrupt:[m[41m[m
+bot.py:114: trailing whitespace.
+[32m+[m[32m        logging.info('----------------------- Service Stopped -----------------------')[m[41m[m
+bot.py:115: trailing whitespace.
+[32m+[m[41m[m
+bot.py:116: trailing whitespace.
+[32m+[m[41m[m
+bot.py:115: new blank line at EOF.
+database/users_db.py:3: trailing whitespace.
+[32m+[m[32mfrom info import DB_URL, DB_NAME[m[41m [m
+database/users_db.py:8: trailing whitespace.
+[32m+[m[41m    [m
+database/users_db.py:15: trailing whitespace.
+[32m+[m[41m        [m
+database/users_db.py:44: trailing whitespace.
+[32m+[m[41m        [m
+database/users_db.py:66: trailing whitespace.
+[32m+[m[41m        [m
+database/users_db.py:78: trailing whitespace.
+[32m+[m[41m    [m
+database/users_db.py:142: trailing whitespace.
+[32m+[m[41m        [m
+database/users_db.py:157: trailing whitespace.
+[32m+[m[41m        [m
+database/users_db.py:165: trailing whitespace.
+[32m+[m[41m            [m
+info.py:58: trailing whitespace.
+[32m+[m[32mFILE_PIC = environ.get('FILE_PIC', 'https://ibb.co/0yLJqB7D') # file image[m[41m [m
+plugins/Maintenance.py:4: trailing whitespace.
+[32m+[m[32mfrom info import *[m[41m [m
+plugins/Premium.py:14: trailing whitespace.
+[32m+[m[32m        current_time = time_zone.strftime("%d-%m-%Y\n⏱️ ᴊᴏɪɴɪɴɢ ᴛɪᴍᴇ : %I:%M:%S %p")[m[41m [m
+plugins/Premium.py:15: trailing whitespace.
+[32m+[m[32m        user_id = int(message.command[1])[m[41m  [m
+plugins/Premium.py:21: trailing whitespace.
+[32m+[m[41m            [m
+plugins/Premium.py:26: trailing whitespace.
+[32m+[m[32m            user_data = {"id": user_id, "expiry_time": expiry_time}[m[41m  [m
+plugins/Premium.py:27: trailing whitespace.
+[32m+[m[32m            await db.update_user(user_data)[m[41m [m
+plugins/Premium.py:29: trailing whitespace.
+[32m+[m[32m            expiry = data.get("expiry_time")[m[41m   [m
+plugins/Premium.py:31: trailing whitespace.
+[32m+[m[32m            expiry_str_ist = expiry.astimezone(pytz.timezone("Asia/Dhaka")).strftime("%d-%m-%Y 𝘈𝘵 : %I:%M:%S %p")[m[41m         [m
+plugins/Premium.py:36: trailing whitespace.
+[32m+[m[32m                    text=f"🎉 𝘊𝘰𝘯𝘨𝘳𝘢𝘵𝘶𝘭𝘢𝘵𝘪𝘰𝘯𝘴! 𝘠𝘰𝘶'𝘷𝘦 𝘨𝘰𝘵 𝘗𝘳𝘦𝘮𝘪𝘶𝘮 𝘈𝘤𝘤𝘦𝘴𝘴!\n\n⏳ 𝘋𝘶𝘳𝘢𝘵𝘪𝘰𝘯 : {time}\n📅 𝘌𝘹𝘱𝘪𝘳𝘺 : {expiry_str_ist}\n\n✨ 𝘌𝘯𝘫𝘰𝘺 𝘺𝘰𝘶𝘳 𝘱𝘳𝘦𝘮𝘪𝘶𝘮 𝘣𝘦𝘯𝘦𝘧𝘪𝘵𝘴!", disable_web_page_preview=True[m[41m             [m
+plugins/Premium.py:37: trailing whitespace.
+[32m+[m[32m                )[m[41m    [m
+plugins/Premium.py:40: trailing whitespace.
+[32m+[m[41m                [m
+plugins/Premium.py:42: trailing whitespace.
+[32m+[m[41m                    [m
+plugins/Premium.py:68: trailing whitespace.
+[32m+[m[32m    user = message.from_user.mention[m[41m [m
+plugins/Premium.py:72: trailing whitespace.
+[32m+[m[32m        expiry = data.get("expiry_time")[m[41m [m
+plugins/Premium.py:74: trailing whitespace.
+[32m+[m[32m        expiry_str_in_ist = expiry.astimezone(pytz.timezone("Asia/Dhaka")).strftime("%d-%m-%Y  ⏰: %I:%M:%S %p")[m[41m            [m
+plugins/Premium.py:83: trailing whitespace.
+[32m+[m[32m        btn = [[m[41m                                [m
+plugins/Premium.py:84: trailing whitespace.
+[32m+[m[32m            [InlineKeyboardButton('🤞🏻ɢᴇᴛ ʟᴏᴡ ᴘʀɪᴄᴇ ᴘʟᴀɴs 🍿', callback_data='seeplans')]][m[41m            [m
+plugins/Premium.py:85: trailing whitespace.
+[32m+[m[32m        reply_markup = InlineKeyboardMarkup(btn)[m[41m         [m
+plugins/Premium.py:87: trailing whitespace.
+[32m+[m[41m        [m
+plugins/Premium.py:106: trailing whitespace.
+[32m+[m[41m    [m
+plugins/Premium.py:109: trailing whitespace.
+[32m+[m[32m    aa = await message.reply_text("Fetching ...")[m[41m  [m
+plugins/Premium.py:113: trailing whitespace.
+[32m+[m[32m        users_list.append(user)[m[41m    [m
+plugins/Premium.py:114: trailing whitespace.
+[32m+[m[32m    user_data = {user['id']: await db.get_user(user['id']) for user in users_list}[m[41m    [m
+plugins/Premium.py:119: trailing whitespace.
+[32m+[m[32m        expiry = data.get("expiry_time") if data else None[m[41m        [m
+plugins/Premium.py:122: trailing whitespace.
+[32m+[m[32m            expiry_str_in_ist = expiry_ist.strftime("%d-%m-%Y %I:%M:%S %p")[m[41m          [m
+plugins/Premium.py:127: trailing whitespace.
+[32m+[m[32m            minutes, _ = divmod(remainder, 60)[m[41m            [m
+plugins/Premium.py:128: trailing whitespace.
+[32m+[m[32m            time_left_str = f"{int(days)} days, {int(hours)} hours, {int(minutes)} minutes"[m[41m            [m
+plugins/Premium.py:137: trailing whitespace.
+[32m+[m[32m    new = "Paid Users - \n\n" + "\n".join(new_users)[m[41m   [m
+plugins/Premium.py:157: trailing whitespace.
+[32m+[m[41m        [m
+plugins/Premium.py:176: trailing whitespace.
+[32m+[m[41m    [m
+plugins/Premium.py:178: trailing whitespace.
+[32m+[m[41m    [m
+plugins/Premium.py:178: new blank line at EOF.
+plugins/avbot.py:13: trailing whitespace.
+[32m+[m[32m    bot_user = await bot.get_me()[m[41m    [m
+plugins/avbot.py:59: trailing whitespace.
+[32m+[m[41m    [m
+plugins/avbot.py:103: trailing whitespace.
+[32m+[m[41m    [m
+plugins/batch.py:19: trailing whitespace.
+[32m+[m[41m    [m
+plugins/batch.py:57: trailing whitespace.
+[32m+[m[41m    [m
+plugins/batch.py:61: trailing whitespace.
+[32m+[m[41m    [m
+plugins/batch.py:64: trailing whitespace.
+[32m+[m[41m    [m
+plugins/batch.py:68: trailing whitespace.
+[32m+[m[41m    [m
+plugins/batch.py:77: trailing whitespace.
+[32m+[m[41m    [m
+plugins/broadcast.py:1: trailing whitespace.
+[32m+[m[32mfrom pyrogram import Client, filters[m[41m[m
+plugins/broadcast.py:2: trailing whitespace.
+[32m+[m[32mfrom pyrogram.types import ([m[41m[m
+plugins/broadcast.py:3: trailing whitespace.
+[32m+[m[32m    InlineKeyboardButton, InlineKeyboardMarkup,[m[41m[m
+plugins/broadcast.py:4: trailing whitespace.
+[32m+[m[32m    ReplyKeyboardRemove[m[41m[m
+plugins/broadcast.py:5: trailing whitespace.
+[32m+[m[32m)[m[41m[m
+plugins/broadcast.py:6: trailing whitespace.
+[32m+[m[32mfrom pyrogram.errors import FloodWait, InputUserDeactivated, UserIsBlocked, PeerIdInvalid[m[41m[m
+plugins/broadcast.py:7: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:8: trailing whitespace.
+[32m+[m[32mimport time[m[41m[m
+plugins/broadcast.py:9: trailing whitespace.
+[32m+[m[32mimport asyncio[m[41m[m
+plugins/broadcast.py:10: trailing whitespace.
+[32m+[m[32mimport logging[m[41m[m
+plugins/broadcast.py:11: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:12: trailing whitespace.
+[32m+[m[32mfrom database.users_db import db[m[41m[m
+plugins/broadcast.py:13: trailing whitespace.
+[32m+[m[32mfrom info import ADMINS[m[41m[m
+plugins/broadcast.py:14: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:15: trailing whitespace.
+[32m+[m[32mlock = asyncio.Lock()[m[41m[m
+plugins/broadcast.py:16: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:17: trailing whitespace.
+[32m+[m[32mclass temp(object):[m[41m[m
+plugins/broadcast.py:18: trailing whitespace.
+[32m+[m[32m    USERS_CANCEL = False[m[41m[m
+plugins/broadcast.py:19: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:20: trailing whitespace.
+[32m+[m[32mdef get_readable_time(seconds):[m[41m[m
+plugins/broadcast.py:21: trailing whitespace.
+[32m+[m[32m    periods = [('days', 86400), ('hour', 3600), ('min', 60), ('sec', 1)][m[41m[m
+plugins/broadcast.py:22: trailing whitespace.
+[32m+[m[32m    result = ''[m[41m[m
+plugins/broadcast.py:23: trailing whitespace.
+[32m+[m[32m    for period_name, period_seconds in periods:[m[41m[m
+plugins/broadcast.py:24: trailing whitespace.
+[32m+[m[32m        if seconds >= period_seconds:[m[41m[m
+plugins/broadcast.py:25: trailing whitespace.
+[32m+[m[32m            period_value, seconds = divmod(seconds, period_seconds)[m[41m[m
+plugins/broadcast.py:26: trailing whitespace.
+[32m+[m[32m            result += f'{int(period_value)}{period_name}'[m[41m[m
+plugins/broadcast.py:27: trailing whitespace.
+[32m+[m[32m    return result[m[41m[m
+plugins/broadcast.py:28: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:29: trailing whitespace.
+[32m+[m[32masync def users_broadcast(user_id, message, is_pin):[m[41m[m
+plugins/broadcast.py:30: trailing whitespace.
+[32m+[m[32m    try:[m[41m[m
+plugins/broadcast.py:31: trailing whitespace.
+[32m+[m[32m        m = await message.copy(chat_id=user_id)[m[41m[m
+plugins/broadcast.py:32: trailing whitespace.
+[32m+[m[32m        if is_pin:[m[41m[m
+plugins/broadcast.py:33: trailing whitespace.
+[32m+[m[32m            await m.pin(both_sides=True)[m[41m[m
+plugins/broadcast.py:34: trailing whitespace.
+[32m+[m[32m        return True, "Success"[m[41m[m
+plugins/broadcast.py:35: trailing whitespace.
+[32m+[m[32m    except FloodWait as e:[m[41m[m
+plugins/broadcast.py:36: trailing whitespace.
+[32m+[m[32m        await asyncio.sleep(e.value)[m[41m[m
+plugins/broadcast.py:37: trailing whitespace.
+[32m+[m[32m        return await users_broadcast(user_id, message, is_pin)[m[41m[m
+plugins/broadcast.py:38: trailing whitespace.
+[32m+[m[32m    except InputUserDeactivated:[m[41m[m
+plugins/broadcast.py:39: trailing whitespace.
+[32m+[m[32m        await db.delete_user(int(user_id))[m[41m[m
+plugins/broadcast.py:40: trailing whitespace.
+[32m+[m[32m        logging.info(f"{user_id} - Removed from Database, since deleted account.")[m[41m[m
+plugins/broadcast.py:41: trailing whitespace.
+[32m+[m[32m        return False, "Deleted"[m[41m[m
+plugins/broadcast.py:42: trailing whitespace.
+[32m+[m[32m    except UserIsBlocked:[m[41m[m
+plugins/broadcast.py:43: trailing whitespace.
+[32m+[m[32m        logging.info(f"{user_id} - Blocked the bot.")[m[41m[m
+plugins/broadcast.py:44: trailing whitespace.
+[32m+[m[32m        await db.delete_user(user_id)[m[41m[m
+plugins/broadcast.py:45: trailing whitespace.
+[32m+[m[32m        return False, "Blocked"[m[41m[m
+plugins/broadcast.py:46: trailing whitespace.
+[32m+[m[32m    except PeerIdInvalid:[m[41m[m
+plugins/broadcast.py:47: trailing whitespace.
+[32m+[m[32m        await db.delete_user(int(user_id))[m[41m[m
+plugins/broadcast.py:48: trailing whitespace.
+[32m+[m[32m        logging.info(f"{user_id} - PeerIdInvalid")[m[41m[m
+plugins/broadcast.py:49: trailing whitespace.
+[32m+[m[32m        return False, "Error"[m[41m[m
+plugins/broadcast.py:50: trailing whitespace.
+[32m+[m[32m    except Exception as e:[m[41m[m
+plugins/broadcast.py:51: trailing whitespace.
+[32m+[m[32m        logging.error(f"Error broadcasting to {user_id}: {e}")[m[41m[m
+plugins/broadcast.py:52: trailing whitespace.
+[32m+[m[32m        return False, "Error"[m[41m[m
+plugins/broadcast.py:53: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:54: trailing whitespace.
+[32m+[m[32m@Client.on_callback_query(filters.regex(r'^broadcast_cancel'))[m[41m[m
+plugins/broadcast.py:55: trailing whitespace.
+[32m+[m[32masync def broadcast_cancel(bot, query):[m[41m[m
+plugins/broadcast.py:56: trailing whitespace.
+[32m+[m[32m    _, ident = query.data.split("#")[m[41m[m
+plugins/broadcast.py:57: trailing whitespace.
+[32m+[m[32m    if ident == 'users':[m[41m[m
+plugins/broadcast.py:58: trailing whitespace.
+[32m+[m[32m        await query.message.edit("Trying to cancel users broadcasting...")[m[41m[m
+plugins/broadcast.py:59: trailing whitespace.
+[32m+[m[32m        temp.USERS_CANCEL = True[m[41m[m
+plugins/broadcast.py:60: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:61: trailing whitespace.
+[32m+[m[32masync def process_broadcast(bot, message, is_pin: bool):[m[41m[m
+plugins/broadcast.py:62: trailing whitespace.
+[32m+[m[32m    if lock.locked():[m[41m[m
+plugins/broadcast.py:63: trailing whitespace.
+[32m+[m[32m        return await message.reply('Currently broadcast processing, Wait for complete.')[m[41m[m
+plugins/broadcast.py:64: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:65: trailing whitespace.
+[32m+[m[32m    await bot.send_message(chat_id=message.chat.id, text="Broadcast started...", reply_markup=ReplyKeyboardRemove())[m[41m[m
+plugins/broadcast.py:66: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:67: trailing whitespace.
+[32m+[m[32m    users = await db.get_all_users()[m[41m[m
+plugins/broadcast.py:68: trailing whitespace.
+[32m+[m[32m    b_msg = message.reply_to_message[m[41m[m
+plugins/broadcast.py:69: trailing whitespace.
+[32m+[m[32m    b_sts = await message.reply_text(text='<b>Broadcasting your messages to users ⌛️</b>')[m[41m[m
+plugins/broadcast.py:70: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:71: trailing whitespace.
+[32m+[m[32m    start_time = time.time()[m[41m[m
+plugins/broadcast.py:72: trailing whitespace.
+[32m+[m[32m    total_users = await db.total_users_count()[m[41m[m
+plugins/broadcast.py:73: trailing whitespace.
+[32m+[m[32m    done = 0[m[41m[m
+plugins/broadcast.py:74: trailing whitespace.
+[32m+[m[32m    success = 0[m[41m[m
+plugins/broadcast.py:75: trailing whitespace.
+[32m+[m[32m    failed = 0[m[41m[m
+plugins/broadcast.py:76: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:77: trailing whitespace.
+[32m+[m[32m    async with lock:[m[41m[m
+plugins/broadcast.py:78: trailing whitespace.
+[32m+[m[32m        async for user in users:[m[41m[m
+plugins/broadcast.py:79: trailing whitespace.
+[32m+[m[32m            if temp.USERS_CANCEL:[m[41m[m
+plugins/broadcast.py:80: trailing whitespace.
+[32m+[m[32m                temp.USERS_CANCEL = False[m[41m[m
+plugins/broadcast.py:81: trailing whitespace.
+[32m+[m[32m                time_taken = get_readable_time(time.time() - start_time)[m[41m[m
+plugins/broadcast.py:82: trailing whitespace.
+[32m+[m[32m                await b_sts.edit([m[41m[m
+plugins/broadcast.py:83: trailing whitespace.
+[32m+[m[32m                    f"❌ Users broadcast cancelled!\nCompleted in {time_taken}\n\n"[m[41m[m
+plugins/broadcast.py:84: trailing whitespace.
+[32m+[m[32m                    f"Total Users: <code>{total_users}</code>\n"[m[41m[m
+plugins/broadcast.py:85: trailing whitespace.
+[32m+[m[32m                    f"Completed: <code>{done}</code>\n"[m[41m[m
+plugins/broadcast.py:86: trailing whitespace.
+[32m+[m[32m                    f"Success: <code>{success}</code>"[m[41m[m
+plugins/broadcast.py:87: trailing whitespace.
+[32m+[m[32m                )[m[41m[m
+plugins/broadcast.py:88: trailing whitespace.
+[32m+[m[32m                return[m[41m[m
+plugins/broadcast.py:89: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:90: trailing whitespace.
+[32m+[m[32m            success_flag, sts = await users_broadcast(int(user['id']), b_msg, is_pin)[m[41m[m
+plugins/broadcast.py:91: trailing whitespace.
+[32m+[m[32m            if sts == 'Success':[m[41m[m
+plugins/broadcast.py:92: trailing whitespace.
+[32m+[m[32m                success += 1[m[41m[m
+plugins/broadcast.py:93: trailing whitespace.
+[32m+[m[32m            elif sts == 'Error':[m[41m[m
+plugins/broadcast.py:94: trailing whitespace.
+[32m+[m[32m                failed += 1[m[41m[m
+plugins/broadcast.py:95: trailing whitespace.
+[32m+[m[32m            done += 1[m[41m[m
+plugins/broadcast.py:96: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:97: trailing whitespace.
+[32m+[m[32m            if done % 20 == 0:[m[41m[m
+plugins/broadcast.py:98: trailing whitespace.
+[32m+[m[32m                btn = [[InlineKeyboardButton('CANCEL', callback_data='broadcast_cancel#users')]][m[41m[m
+plugins/broadcast.py:99: trailing whitespace.
+[32m+[m[32m                await b_sts.edit([m[41m[m
+plugins/broadcast.py:100: trailing whitespace.
+[32m+[m[32m                    f"📢 Users broadcast in progress...\n\n"[m[41m[m
+plugins/broadcast.py:101: trailing whitespace.
+[32m+[m[32m                    f"Total Users: <code>{total_users}</code>\n"[m[41m[m
+plugins/broadcast.py:102: trailing whitespace.
+[32m+[m[32m                    f"Completed: <code>{done}</code>\n"[m[41m[m
+plugins/broadcast.py:103: trailing whitespace.
+[32m+[m[32m                    f"Success: <code>{success}</code>",[m[41m[m
+plugins/broadcast.py:104: trailing whitespace.
+[32m+[m[32m                    reply_markup=InlineKeyboardMarkup(btn)[m[41m[m
+plugins/broadcast.py:105: trailing whitespace.
+[32m+[m[32m                )[m[41m[m
+plugins/broadcast.py:106: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:107: trailing whitespace.
+[32m+[m[32m        time_taken = get_readable_time(time.time() - start_time)[m[41m[m
+plugins/broadcast.py:108: trailing whitespace.
+[32m+[m[32m        await b_sts.edit([m[41m[m
+plugins/broadcast.py:109: trailing whitespace.
+[32m+[m[32m            f"✅ Users broadcast completed!\nCompleted in {time_taken}\n\n"[m[41m[m
+plugins/broadcast.py:110: trailing whitespace.
+[32m+[m[32m            f"Total Users: <code>{total_users}</code>\n"[m[41m[m
+plugins/broadcast.py:111: trailing whitespace.
+[32m+[m[32m            f"Completed: <code>{done}</code>\n"[m[41m[m
+plugins/broadcast.py:112: trailing whitespace.
+[32m+[m[32m            f"Success: <code>{success}</code>\n"[m[41m[m
+plugins/broadcast.py:113: trailing whitespace.
+[32m+[m[32m            f"Failed: <code>{failed}</code>"[m[41m[m
+plugins/broadcast.py:114: trailing whitespace.
+[32m+[m[32m        )[m[41m[m
+plugins/broadcast.py:115: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:116: trailing whitespace.
+[32m+[m[32m# Command: /broadcast (only send)[m[41m[m
+plugins/broadcast.py:117: trailing whitespace.
+[32m+[m[32m@Client.on_message(filters.command("broadcast") & filters.user(ADMINS) & filters.reply)[m[41m[m
+plugins/broadcast.py:118: trailing whitespace.
+[32m+[m[32masync def broadcast_only(bot, message):[m[41m[m
+plugins/broadcast.py:119: trailing whitespace.
+[32m+[m[32m    await process_broadcast(bot, message, is_pin=False)[m[41m[m
+plugins/broadcast.py:120: trailing whitespace.
+[32m+[m[41m[m
+plugins/broadcast.py:121: trailing whitespace.
+[32m+[m[32m# Command: /pin_broadcast (send + pin)[m[41m[m
+plugins/broadcast.py:122: trailing whitespace.
+[32m+[m[32m@Client.on_message(filters.command("pin_broadcast") & filters.user(ADMINS) & filters.reply)[m[41m[m
+plugins/broadcast.py:123: trailing whitespace.
+[32m+[m[32masync def broadcast_with_pin(bot, message):[m[41m[m
+plugins/broadcast.py:124: trailing whitespace.
+[32m+[m[32m    await process_broadcast(bot, message, is_pin=True)[m[41m[m
+plugins/channel_stream.py:1: trailing whitespace.
+[32m+[m[32mimport asyncio[m[41m[m
+plugins/channel_stream.py:2: trailing whitespace.
+[32m+[m[32mimport os[m[41m[m
+plugins/channel_stream.py:3: trailing whitespace.
+[32m+[m[32mimport random[m[41m[m
+plugins/channel_stream.py:4: trailing whitespace.
+[32m+[m[32mfrom web.utils.file_properties import get_hash[m[41m[m
+plugins/channel_stream.py:5: trailing whitespace.
+[32m+[m[32mfrom pyrogram import Client, filters, enums[m[41m[m
+plugins/channel_stream.py:6: trailing whitespace.
+[32m+[m[32mfrom info import BIN_CHANNEL, build_url, CHANNEL, BOT_USERNAME, IS_SHORTLINK, CHANNEL_FILE_CAPTION, HOW_TO_OPEN[m[41m[m
+plugins/channel_stream.py:7: trailing whitespace.
+[32m+[m[32mfrom utils import get_size, get_shortlink[m[41m[m
+plugins/channel_stream.py:8: trailing whitespace.
+[32m+[m[32mfrom Script import script[m[41m[m
+plugins/channel_stream.py:9: trailing whitespace.
+[32m+[m[32mfrom links import is_playable[m[41m[m
+plugins/channel_stream.py:10: trailing whitespace.
+[32m+[m[32mfrom database.users_db import db[m[41m[m
+plugins/channel_stream.py:11: trailing whitespace.
+[32m+[m[32mfrom pyrogram.errors import FloodWait[m[41m[m
+plugins/channel_stream.py:12: trailing whitespace.
+[32m+[m[32mfrom pyrogram.types import Message, InlineKeyboardMarkup, InlineKeyboardButton[m[41m[m
+plugins/channel_stream.py:13: trailing whitespace.
+[32m+[m[41m[m
+plugins/channel_stream.py:14: trailing whitespace.
+[32m+[m[32m@Client.on_message(filters.channel & (filters.document | filters.video) & ~filters.forwarded, group=-1)[m[41m[m
+plugins/channel_stream.py:15: trailing whitespace.
+[32m+[m[32masync def channel_receive_handler(bot: Client, broadcast: Message):[m[41m[m
+plugins/channel_stream.py:16: trailing whitespace.
+[32m+[m[32m    try:[m[41m[m
+plugins/channel_stream.py:17: trailing whitespace.
+[32m+[m[32m        chat_id = broadcast.chat.id[m[41m[m
+plugins/channel_stream.py:18: trailing whitespace.
+[32m+[m[32m        if str(chat_id).startswith("-100"):[m[41m[m
+plugins/channel_stream.py:19: trailing whitespace.
+[32m+[m[32m            is_banned = await db.is_channel_blocked(chat_id)[m[41m[m
+plugins/channel_stream.py:20: trailing whitespace.
+[32m+[m[32m            if is_banned:[m[41m[m
+plugins/channel_stream.py:21: trailing whitespace.
+[32m+[m[32m                block_data = await db.get_channel_block_data(chat_id)[m[41m[m
+plugins/channel_stream.py:22: trailing whitespace.
+[32m+[m[32m                try:[m[41m[m
+plugins/channel_stream.py:23: trailing whitespace.
+[32m+[m[32m                    await bot.send_message([m[41m[m
+plugins/channel_stream.py:24: trailing whitespace.
+[32m+[m[32m                        chat_id,[m[41m[m
+plugins/channel_stream.py:25: trailing whitespace.
+[32m+[m[32m                        f"🚫 **Tʜɪꜱ ᴄʜᴀɴɴᴇʟ ɪꜱ ʙᴀɴɴᴇᴅ ғʀᴏᴍ ᴜꜱɪɴɢ ᴛʜᴇ ʙᴏᴛ.**\n\n"[m[41m[m
+plugins/channel_stream.py:26: trailing whitespace.
+[32m+[m[32m                        f"🔄 **Cᴏɴᴛᴀᴄᴛ ᴀᴅᴍɪɴ ɪғ ʏᴏᴜ ᴛʜɪɴᴋ ᴛʜɪꜱ ɪꜱ ᴀ ᴍɪꜱᴛᴀᴋᴇ.**\n\n@mineheartO"[m[41m[m
+plugins/channel_stream.py:27: trailing whitespace.
+[32m+[m[32m                    )[m[41m[m
+plugins/channel_stream.py:28: trailing whitespace.
+[32m+[m[32m                except:[m[41m[m
+plugins/channel_stream.py:29: trailing whitespace.
+[32m+[m[32m                    pass  # mute errors[m[41m[m
+plugins/channel_stream.py:30: trailing whitespace.
+[32m+[m[32m                await bot.leave_chat(chat_id)[m[41m[m
+plugins/channel_stream.py:31: trailing whitespace.
+[32m+[m[32m                return[m[41m[m
+plugins/channel_stream.py:32: trailing whitespace.
+[32m+[m[32m        file = broadcast.document or broadcast.video[m[41m[m
+plugins/channel_stream.py:33: trailing whitespace.
+[32m+[m[32m        file_name = file.file_name if file else "Unknown File"[m[41m[m
+plugins/channel_stream.py:34: trailing whitespace.
+[32m+[m[32m        msg = await broadcast.forward(chat_id=BIN_CHANNEL)[m[41m[m
+plugins/channel_stream.py:35: trailing whitespace.
+[32m+[m[32m        raw_stream = build_url(f"watch/{msg.id}/Dekho.mkv", {"hash": get_hash(msg)})[m[41m[m
+plugins/channel_stream.py:36: trailing whitespace.
+[32m+[m[32m        raw_dl_page = build_url(f"dl/{msg.id}", {"hash": get_hash(msg)})[m[41m[m
+plugins/channel_stream.py:37: trailing whitespace.
+[32m+[m[32m        raw_direct = build_url(str(msg.id), {"hash": get_hash(msg)})[m[41m[m
+plugins/channel_stream.py:38: trailing whitespace.
+[32m+[m[32m        raw_file_link = f"https://t.me/{BOT_USERNAME}?start=file_{msg.id}"[m[41m[m
+plugins/channel_stream.py:39: trailing whitespace.
+[32m+[m[32m        links = [("• ᴡᴀᴛᴄʜ •", raw_stream)] if is_playable(file.file_name, file.mime_type) else [][m[41m[m
+plugins/channel_stream.py:40: trailing whitespace.
+[32m+[m[32m        links += [("• ᴅᴏᴡɴʟᴏᴀᴅ •", raw_dl_page), ("• ᴅɪʀᴇᴄᴛ •", raw_direct)][m[41m[m
+plugins/channel_stream.py:41: trailing whitespace.
+[32m+[m[32m        file_link = raw_file_link[m[41m[m
+plugins/channel_stream.py:42: trailing whitespace.
+[32m+[m[32m        if IS_SHORTLINK:[m[41m[m
+plugins/channel_stream.py:43: trailing whitespace.
+[32m+[m[32m            links = [(label, await get_shortlink(url)) for label, url in links][m[41m[m
+plugins/channel_stream.py:44: trailing whitespace.
+[32m+[m[32m            file_link = await get_shortlink(raw_file_link)[m[41m[m
+plugins/channel_stream.py:45: trailing whitespace.
+[32m+[m[32m        await msg.reply_text([m[41m[m
+plugins/channel_stream.py:46: trailing whitespace.
+[32m+[m[32m            text=f"**Channel Name:** `{broadcast.chat.title}`\n**CHANNEL ID:** `{broadcast.chat.id}`\n**Rᴇǫᴜᴇsᴛ ᴜʀʟ:** {links[0][1]}",[m[41m[m
+plugins/channel_stream.py:47: trailing whitespace.
+[32m+[m[32m            quote=True[m[41m[m
+plugins/channel_stream.py:48: trailing whitespace.
+[32m+[m[32m        )[m[41m[m
+plugins/channel_stream.py:49: trailing whitespace.
+[32m+[m[32m        new_caption = CHANNEL_FILE_CAPTION.format(CHANNEL, file_name)[m[41m[m
+plugins/channel_stream.py:50: trailing whitespace.
+[32m+[m[32m        buttons_list = [[m[41m[m
+plugins/channel_stream.py:51: trailing whitespace.
+[32m+[m[32m            [InlineKeyboardButton(label, url=url) for label, url in links],[m[41m[m
+plugins/channel_stream.py:52: trailing whitespace.
+[32m+[m[32m            [InlineKeyboardButton('• ᴄʜᴇᴄᴋ ʜᴇʀᴇ ᴛᴏ ɢᴇᴛ ғɪʟᴇ •', url=file_link)][m[41m[m
+plugins/channel_stream.py:53: trailing whitespace.
+[32m+[m[32m        ][m[41m[m
+plugins/channel_stream.py:54: trailing whitespace.
+[32m+[m[32m        if IS_SHORTLINK:[m[41m[m
+plugins/channel_stream.py:55: trailing whitespace.
+[32m+[m[32m            buttons_list.append([[m[41m[m
+plugins/channel_stream.py:56: trailing whitespace.
+[32m+[m[32m                InlineKeyboardButton("• ʜᴏᴡ ᴛᴏ ᴏᴘᴇɴ •", url=HOW_TO_OPEN)[m[41m[m
+plugins/channel_stream.py:57: trailing whitespace.
+[32m+[m[32m            ])[m[41m[m
+plugins/channel_stream.py:58: trailing whitespace.
+[32m+[m[32m        buttons = InlineKeyboardMarkup(buttons_list)[m[41m[m
+plugins/channel_stream.py:59: trailing whitespace.
+[32m+[m[32m        await bot.edit_message_caption([m[41m[m
+plugins/channel_stream.py:60: trailing whitespace.
+[32m+[m[32m            chat_id=broadcast.chat.id,[m[41m[m
+plugins/channel_stream.py:61: trailing whitespace.
+[32m+[m[32m            message_id=broadcast.id,[m[41m[m
+plugins/channel_stream.py:62: trailing whitespace.
+[32m+[m[32m            caption=new_caption,[m[41m[m
+plugins/channel_stream.py:63: trailing whitespace.
+[32m+[m[32m            reply_markup=buttons,[m[41m[m
+plugins/channel_stream.py:64: trailing whitespace.
+[32m+[m[32m            parse_mode=enums.ParseMode.HTML[m[41m[m
+plugins/channel_stream.py:65: trailing whitespace.
+[32m+[m[32m        )[m[41m[m
+plugins/channel_stream.py:66: trailing whitespace.
+[32m+[m[41m[m
+plugins/channel_stream.py:67: trailing whitespace.
+[32m+[m[32m    except asyncio.exceptions.TimeoutError:[m[41m[m
+plugins/channel_stream.py:68: trailing whitespace.
+[32m+[m[32m        print("Request Timed Out! Retrying...")[m[41m[m
+plugins/channel_stream.py:69: trailing whitespace.
+[32m+[m[32m        await asyncio.sleep(5)[m[41m[m
+plugins/channel_stream.py:70: trailing whitespace.
+[32m+[m[32m        await channel_receive_handler(bot, broadcast)[m[41m[m
+plugins/channel_stream.py:71: trailing whitespace.
+[32m+[m[41m[m
+plugins/channel_stream.py:72: trailing whitespace.
+[32m+[m[32m    except FloodWait as w:[m[41m[m
+plugins/channel_stream.py:73: trailing whitespace.
+[32m+[m[32m        print(f"Sleeping for {w.value}s due to FloodWait")[m[41m[m
+plugins/channel_stream.py:74: trailing whitespace.
+[32m+[m[32m        await asyncio.sleep(w.value)[m[41m[m
+plugins/channel_stream.py:75: trailing whitespace.
+[32m+[m[41m[m
+plugins/channel_stream.py:76: trailing whitespace.
+[32m+[m[32m    except Exception as e:[m[41m[m
+plugins/channel_stream.py:77: trailing whitespace.
+[32m+[m[32m        await bot.send_message(chat_id=BIN_CHANNEL, text=f"❌ **Error:** `{e}`", disable_web_page_preview=True)[m[41m[m
+plugins/channel_stream.py:78: trailing whitespace.
+[32m+[m[32m        print(f"❌ Can't edit channel message! Error: {e}")[m[41m[m
+plugins/commend.py:19: trailing whitespace.
+[32m+[m[32mBATCH_FILES = {}[m[41m  [m
+plugins/commend.py:166: trailing whitespace.
+[32m+[m[41m	    [m
+plugins/commend.py:185: trailing whitespace.
+[32m+[m[41m    [m
+plugins/commend.py:202: trailing whitespace.
+[32m+[m[41m	    [m
+plugins/commend.py:215: trailing whitespace.
+[32m+[m[32m        )[m[41m  [m
+plugins/commend.py:269: trailing whitespace.
+[32m+[m[32m        m=await query.message.reply_sticker("CAACAgQAAxkBAAEiLZ9l7VMuTY7QHn4edR6ouHUosQQ9gwACFxIAArzT-FOmYU0gLeJu7x4E")[m[41m [m
+plugins/commend.py:281: trailing whitespace.
+[32m+[m[32m        user_id = query.from_user.id[m[41m	    [m
+plugins/commend.py:308: trailing whitespace.
+[32m+[m[32m        user_id = query.from_user.id[m[41m	    [m
+plugins/commend.py:357: trailing whitespace.
+[32m+[m[41m		[m
+plugins/commend.py:373: trailing whitespace.
+[32m+[m[41m	[m
+plugins/commend.py:436: trailing whitespace.
+[32m+[m[32m        disable_web_page_preview=True,[m[41m [m
+plugins/commend.py:440: trailing whitespace.
+[32m+[m[41m [m
+plugins/commend.py:449: trailing whitespace.
+[32m+[m[32m        disable_web_page_preview=True,[m[41m [m
+plugins/private_stream.py:1: trailing whitespace.
+[32m+[m[32mimport asyncio[m[41m[m
+plugins/private_stream.py:2: trailing whitespace.
+[32m+[m[32mimport time[m[41m[m
+plugins/private_stream.py:3: trailing whitespace.
+[32m+[m[32mfrom pyrogram import Client, filters[m[41m[m
+plugins/private_stream.py:4: trailing whitespace.
+[32m+[m[32mfrom pyrogram.types import Message, InlineKeyboardMarkup, InlineKeyboardButton[m[41m[m
+plugins/private_stream.py:5: trailing whitespace.
+[32m+[m[32mfrom pyrogram.errors import FloodWait[m[41m[m
+plugins/private_stream.py:6: trailing whitespace.
+[32m+[m[32mfrom info import build_url, BOT_USERNAME, BIN_CHANNEL, CHANNEL, PROTECT_CONTENT, FSUB, MAX_FILES[m[41m[m
+plugins/private_stream.py:7: trailing whitespace.
+[32m+[m[32mfrom database.users_db import db[m[41m[m
+plugins/private_stream.py:8: trailing whitespace.
+[32m+[m[32mfrom web.utils.file_properties import get_hash[m[41m[m
+plugins/private_stream.py:9: trailing whitespace.
+[32m+[m[32mfrom utils import get_size[m[41m[m
+plugins/private_stream.py:10: trailing whitespace.
+[32m+[m[32mfrom plugins.avbot import av_verification, is_user_allowed, is_user_joined[m[41m[m
+plugins/private_stream.py:11: trailing whitespace.
+[32m+[m[32mfrom Script import script[m[41m[m
+plugins/private_stream.py:12: trailing whitespace.
+[32m+[m[32mfrom links import is_playable[m[41m[m
+plugins/private_stream.py:13: trailing whitespace.
+[32m+[m[41m[m
+plugins/private_stream.py:14: trailing whitespace.
+[32m+[m[32m@Client.on_message(filters.private & (filters.document | filters.video | filters.audio), group=4)[m[41m[m
+plugins/private_stream.py:15: trailing whitespace.
+[32m+[m[32masync def private_receive_handler(c: Client, m: Message):[m[41m                    [m
+plugins/private_stream.py:16: trailing whitespace.
+[32m+[m[32m    user_id = m.from_user.id[m[41m[m
+plugins/private_stream.py:17: trailing whitespace.
+[32m+[m[41m[m
+plugins/private_stream.py:18: trailing whitespace.
+[32m+[m[32m    # ✅ Force subscription check[m[41m[m
+plugins/private_stream.py:19: trailing whitespace.
+[32m+[m[32m    if FSUB and not await is_user_joined(c, m):[m[41m [m
+plugins/private_stream.py:20: trailing whitespace.
+[32m+[m[32m        return[m[41m[m
+plugins/private_stream.py:21: trailing whitespace.
+[32m+[m[41m[m
+plugins/private_stream.py:22: trailing whitespace.
+[32m+[m[32m    # 🔒 User Ban Check[m[41m[m
+plugins/private_stream.py:23: trailing whitespace.
+[32m+[m[32m    is_banned = await db.is_user_blocked(user_id)[m[41m[m
+plugins/private_stream.py:24: trailing whitespace.
+[32m+[m[32m    if is_banned:[m[41m[m
+plugins/private_stream.py:25: trailing whitespace.
+[32m+[m[32m        user_data = await db.get_block_data(user_id)[m[41m[m
+plugins/private_stream.py:26: trailing whitespace.
+[32m+[m[32m        await m.reply([m[41m[m
+plugins/private_stream.py:27: trailing whitespace.
+[32m+[m[32m            f"🚫 **Yᴏᴜ ᴀʀᴇ ʙᴀɴɴᴇᴅ ғʀᴏᴍ ᴜꜱɪɴɢ ᴛʜɪꜱ ʙᴏᴛ.**\n\n"[m[41m[m
+plugins/private_stream.py:28: trailing whitespace.
+[32m+[m[32m            f"🔄 **Cᴏɴᴛᴀᴄᴛ ᴀᴅᴍɪɴ ɪғ ʏᴏᴜ ᴛʜɪɴᴋ ᴛʜɪꜱ ɪꜱ ᴀ ᴍɪꜱᴛᴀᴋᴇ.**\n\n@mineheartO"[m[41m[m
+plugins/private_stream.py:29: trailing whitespace.
+[32m+[m[32m        )[m[41m[m
+plugins/private_stream.py:30: trailing whitespace.
+[32m+[m[32m        return[m[41m[m
+plugins/private_stream.py:31: trailing whitespace.
+[32m+[m[32m    if not await db.has_premium_access(user_id):[m[41m[m
+plugins/private_stream.py:32: trailing whitespace.
+[32m+[m[32m        is_allowed, remaining_time = await is_user_allowed(user_id)[m[41m[m
+plugins/private_stream.py:33: trailing whitespace.
+[32m+[m[32m        if not is_allowed:[m[41m[m
+plugins/private_stream.py:34: trailing whitespace.
+[32m+[m[32m            await m.reply_text([m[41m[m
+plugins/private_stream.py:35: trailing whitespace.
+[32m+[m[32m                f"🚫 **Yᴏᴜ ʜᴀᴠᴇ ᴀʟʀᴇᴀᴅʏ ꜱᴇɴᴛ {MAX_FILES} ғɪʟᴇꜱ!**\nPʟᴇᴀꜱᴇ **{remaining_time} Sᴇᴄᴏɴᴅꜱ** ᴛʀʏ ᴀɢᴀɪɴ ʟᴀᴛᴇʀ।",[m[41m[m
+plugins/private_stream.py:36: trailing whitespace.
+[32m+[m[32m                quote=True[m[41m[m
+plugins/private_stream.py:37: trailing whitespace.
+[32m+[m[32m            )[m[41m[m
+plugins/private_stream.py:38: trailing whitespace.
+[32m+[m[32m            return[m[41m[m
+plugins/private_stream.py:39: trailing whitespace.
+[32m+[m[41m[m
+plugins/private_stream.py:40: trailing whitespace.
+[32m+[m[32m    file_id = m.document or m.video or m.audio[m[41m[m
+plugins/private_stream.py:41: trailing whitespace.
+[32m+[m[32m    file_name = file_id.file_name if file_id.file_name else f"Dekho_{int(time.time())}.mkv"[m[41m[m
+plugins/private_stream.py:42: trailing whitespace.
+[32m+[m[32m    file_size = get_size(file_id.file_size)[m[41m[m
+plugins/private_stream.py:43: trailing whitespace.
+[32m+[m[41m[m
+plugins/private_stream.py:44: trailing whitespace.
+[32m+[m[32m    if not await db.has_premium_access(user_id):[m[41m[m
+plugins/private_stream.py:45: trailing whitespace.
+[32m+[m[32m        verified = await av_verification(c, m)[m[41m[m
+plugins/private_stream.py:46: trailing whitespace.
+[32m+[m[32m        if not verified:[m[41m[m
+plugins/private_stream.py:47: trailing whitespace.
+[32m+[m[32m            return[m[41m[m
+plugins/private_stream.py:48: trailing whitespace.
+[32m+[m[41m[m
+plugins/private_stream.py:49: trailing whitespace.
+[32m+[m[32m    try:[m[41m[m
+plugins/private_stream.py:50: trailing whitespace.
+[32m+[m[32m        forwarded = await m.forward(chat_id=BIN_CHANNEL)[m[41m[m
+plugins/private_stream.py:51: trailing whitespace.
+[32m+[m[32m        hash_str = get_hash(forwarded)[m[41m[m
+plugins/private_stream.py:52: trailing whitespace.
+[32m+[m[32m        stream = build_url(f"watch/{forwarded.id}/Dekho_{int(time.time())}.mkv", {"hash": hash_str})[m[41m[m
+plugins/private_stream.py:53: trailing whitespace.
+[32m+[m[32m        dl_page = build_url(f"dl/{forwarded.id}", {"hash": hash_str})[m[41m[m
+plugins/private_stream.py:54: trailing whitespace.
+[32m+[m[32m        direct = build_url(str(forwarded.id), {"hash": hash_str})[m[41m[m
+plugins/private_stream.py:55: trailing whitespace.
+[32m+[m[32m        playable = is_playable(file_id.file_name or (file_name if m.video else ""), file_id.mime_type)[m[41m[m
+plugins/private_stream.py:56: trailing whitespace.
+[32m+[m[41m[m
+plugins/private_stream.py:57: trailing whitespace.
+[32m+[m[32m        links = [("🖥 Watch", "• ᴡᴀᴛᴄʜ •", stream)] if playable else [][m[41m[m
+plugins/private_stream.py:58: trailing whitespace.
+[32m+[m[32m        links += [("📥 Download", "• ᴅᴏᴡɴʟᴏᴀᴅ •", dl_page), ("⚡ Direct", "• ᴅɪʀᴇᴄᴛ •", direct)][m[41m[m
+plugins/private_stream.py:59: trailing whitespace.
+[32m+[m[32m        link_text = "\n\n".join(f"<b>{title} : </b> <code>{url}</code>" for title, _, url in links)[m[41m[m
+plugins/private_stream.py:60: trailing whitespace.
+[32m+[m[32m        link_buttons = [InlineKeyboardButton(label, url=url) for _, label, url in links][m[41m[m
+plugins/private_stream.py:61: trailing whitespace.
+[32m+[m[32m        file_link = f"https://t.me/{BOT_USERNAME}?start=file_{forwarded.id}"[m[41m[m
+plugins/private_stream.py:62: trailing whitespace.
+[32m+[m[32m        share_link = f"https://t.me/share/url?url={file_link}"[m[41m[m
+plugins/private_stream.py:63: trailing whitespace.
+[32m+[m[41m[m
+plugins/private_stream.py:64: trailing whitespace.
+[32m+[m[32m        # ✅ Save file in MongoDB[m[41m[m
+plugins/private_stream.py:65: trailing whitespace.
+[32m+[m[32m        await db.files.insert_one({[m[41m[m
+plugins/private_stream.py:66: trailing whitespace.
+[32m+[m[32m            "user_id": user_id,[m[41m[m
+plugins/private_stream.py:67: trailing whitespace.
+[32m+[m[32m            "file_name": file_name,[m[41m[m
+plugins/private_stream.py:68: trailing whitespace.
+[32m+[m[32m            "file_size": file_size,[m[41m[m
+plugins/private_stream.py:69: trailing whitespace.
+[32m+[m[32m            "file_id": forwarded.id,[m[41m[m
+plugins/private_stream.py:70: trailing whitespace.
+[32m+[m[32m            "hash": hash_str,[m[41m[m
+plugins/private_stream.py:71: trailing whitespace.
+[32m+[m[32m            "timestamp": time.time()[m[41m[m
+plugins/private_stream.py:72: trailing whitespace.
+[32m+[m[32m        })[m[41m[m
+plugins/private_stream.py:73: trailing whitespace.
+[32m+[m[41m[m
+plugins/private_stream.py:74: trailing whitespace.
+[32m+[m[32m        await forwarded.reply_text([m[41m[m
+plugins/private_stream.py:75: trailing whitespace.
+[32m+[m[32m            f"Requested By: [{m.from_user.first_name}](tg://user?id={user_id})\nUser ID: {user_id}\nLink: {links[0][2]}",[m[41m[m
+plugins/private_stream.py:76: trailing whitespace.
+[32m+[m[32m            disable_web_page_preview=True,[m[41m[m
+plugins/private_stream.py:77: trailing whitespace.
+[32m+[m[32m            quote=True[m[41m[m
+plugins/private_stream.py:78: trailing whitespace.
+[32m+[m[32m        )[m[41m[m
+plugins/private_stream.py:79: trailing whitespace.
+[32m+[m[41m[m
+plugins/private_stream.py:80: trailing whitespace.
+[32m+[m[32m        await m.reply_text([m[41m[m
+plugins/private_stream.py:81: trailing whitespace.
+[32m+[m[32m            script.CAPTION_TXT.format(CHANNEL, file_name, file_size, link_text),[m[41m[m
+plugins/private_stream.py:82: trailing whitespace.
+[32m+[m[32m            disable_web_page_preview=True,[m[41m[m
+plugins/private_stream.py:83: trailing whitespace.
+[32m+[m[32m            reply_markup=InlineKeyboardMarkup([[m[41m[m
+plugins/private_stream.py:84: trailing whitespace.
+[32m+[m[32m                link_buttons,[m[41m[m
+plugins/private_stream.py:85: trailing whitespace.
+[32m+[m[32m                [InlineKeyboardButton("• ɢᴇᴛ ғɪʟᴇ •", url=file_link),[m[41m[m
+plugins/private_stream.py:86: trailing whitespace.
+[32m+[m[32m                 InlineKeyboardButton("• ꜱʜᴀʀᴇ•", url=share_link)],[m[41m[m
+plugins/private_stream.py:87: trailing whitespace.
+[32m+[m[32m                [InlineKeyboardButton("• ᴅᴇʟᴇᴛᴇ ғɪʟᴇ •", callback_data=f"deletefile_{forwarded.id}"),[m[41m[m
+plugins/private_stream.py:88: trailing whitespace.
+[32m+[m[32m                 InlineKeyboardButton("• ᴄʟᴏꜱᴇ •", callback_data="close_data")][m[41m[m
+plugins/private_stream.py:89: trailing whitespace.
+[32m+[m[32m            ])[m[41m[m
+plugins/private_stream.py:90: trailing whitespace.
+[32m+[m[32m        )[m[41m[m
+plugins/private_stream.py:91: trailing whitespace.
+[32m+[m[41m[m
+plugins/private_stream.py:92: trailing whitespace.
+[32m+[m[32m    except FloodWait as e:[m[41m[m
+plugins/private_stream.py:93: trailing whitespace.
+[32m+[m[32m        await asyncio.sleep(e.value)[m[41m[m
+plugins/private_stream.py:94: trailing whitespace.
+[32m+[m[32m        await c.send_message(BIN_CHANNEL, f"⚠️ FloodWait: {e.value}s from {m.from_user.first_name}")[m[41m[m
+requirements.txt:15: trailing whitespace.
+[32m+[m[32m#Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+requirements.txt:16: trailing whitespace.
+[32m+[m[32m#This Repo Is By @BOT_OWNER26[m[41m [m
+web/server/__init__.py:16: trailing whitespace.
+[32m+[m[32m# Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+web/server/__init__.py:17: trailing whitespace.
+[32m+[m[32m# This Repo Is By @BOT_OWNER26[m[41m [m
+web/server/clients.py:8: trailing whitespace.
+[32m+[m[32m# Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+web/server/clients.py:9: trailing whitespace.
+[32m+[m[32m# This Repo Is By @BOT_OWNER26[m[41m [m
+web/server/exceptions.py:4: trailing whitespace.
+[32m+[m[32m#Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+web/server/exceptions.py:5: trailing whitespace.
+[32m+[m[32m#This Repo Is By @BOT_OWNER26[m[41m [m
+web/utils/__init__.py:3: trailing whitespace.
+[32m+[m[32m#Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+web/utils/__init__.py:4: trailing whitespace.
+[32m+[m[32m#This Repo Is By @BOT_OWNER26[m[41m [m
+web/utils/config_parser.py:1: trailing whitespace.
+[32m+[m[32mfrom os import environ[m[41m[m
+web/utils/config_parser.py:2: trailing whitespace.
+[32m+[m[32mfrom typing import Dict, Optional[m[41m[m
+web/utils/config_parser.py:3: trailing whitespace.
+[32m+[m[41m[m
+web/utils/config_parser.py:4: trailing whitespace.
+[32m+[m[32m# Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+web/utils/config_parser.py:5: trailing whitespace.
+[32m+[m[32m# This Repo Is By @BOT_OWNER26[m[41m [m
+web/utils/config_parser.py:6: trailing whitespace.
+[32m+[m[32m# For Any Kind Of Error Ask Us In Support Group @AV_SUPPORT_GROUP[m[41m[m
+web/utils/config_parser.py:7: trailing whitespace.
+[32m+[m[41m[m
+web/utils/config_parser.py:8: trailing whitespace.
+[32m+[m[32mclass TokenParser:[m[41m[m
+web/utils/config_parser.py:9: trailing whitespace.
+[32m+[m[32m    def __init__(self, config_file: Optional[str] = None):[m[41m[m
+web/utils/config_parser.py:10: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/config_parser.py:11: trailing whitespace.
+[32m+[m[32m        Initializes the TokenParser class.[m[41m[m
+web/utils/config_parser.py:12: trailing whitespace.
+[32m+[m[41m[m
+web/utils/config_parser.py:13: trailing whitespace.
+[32m+[m[32m        :param config_file: Optional path to a config file (currently unused).[m[41m[m
+web/utils/config_parser.py:14: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/config_parser.py:15: trailing whitespace.
+[32m+[m[32m        self.tokens: Dict[int, str] = {}[m[41m[m
+web/utils/config_parser.py:16: trailing whitespace.
+[32m+[m[32m        self.config_file = config_file  # Reserved for future use[m[41m[m
+web/utils/config_parser.py:17: trailing whitespace.
+[32m+[m[41m[m
+web/utils/config_parser.py:18: trailing whitespace.
+[32m+[m[32m    def parse_from_env(self) -> Dict[int, str]:[m[41m[m
+web/utils/config_parser.py:19: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/config_parser.py:20: trailing whitespace.
+[32m+[m[32m        Parses all environment variables that start with 'MULTI_TOKEN'[m[41m[m
+web/utils/config_parser.py:21: trailing whitespace.
+[32m+[m[32m        and returns them as a dictionary with 1-based integer keys.[m[41m[m
+web/utils/config_parser.py:22: trailing whitespace.
+[32m+[m[41m[m
+web/utils/config_parser.py:23: trailing whitespace.
+[32m+[m[32m        Example:[m[41m[m
+web/utils/config_parser.py:24: trailing whitespace.
+[32m+[m[32m        MULTI_TOKEN1 = 123:ABC[m[41m[m
+web/utils/config_parser.py:25: trailing whitespace.
+[32m+[m[32m        MULTI_TOKEN2 = 456:XYZ[m[41m[m
+web/utils/config_parser.py:26: trailing whitespace.
+[32m+[m[32m        =>[m[41m[m
+web/utils/config_parser.py:27: trailing whitespace.
+[32m+[m[32m        {[m[41m[m
+web/utils/config_parser.py:28: trailing whitespace.
+[32m+[m[32m            1: "123:ABC",[m[41m[m
+web/utils/config_parser.py:29: trailing whitespace.
+[32m+[m[32m            2: "456:XYZ"[m[41m[m
+web/utils/config_parser.py:30: trailing whitespace.
+[32m+[m[32m        }[m[41m[m
+web/utils/config_parser.py:31: trailing whitespace.
+[32m+[m[41m[m
+web/utils/config_parser.py:32: trailing whitespace.
+[32m+[m[32m        :return: Dictionary of token mappings[m[41m[m
+web/utils/config_parser.py:33: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/config_parser.py:34: trailing whitespace.
+[32m+[m[32m        self.tokens = {[m[41m[m
+web/utils/config_parser.py:35: trailing whitespace.
+[32m+[m[32m            idx + 1: value[m[41m[m
+web/utils/config_parser.py:36: trailing whitespace.
+[32m+[m[32m            for idx, (key, value) in enumerate(environ.items())[m[41m[m
+web/utils/config_parser.py:37: trailing whitespace.
+[32m+[m[32m            if key.startswith("MULTI_TOKEN") and value.strip() != ""[m[41m[m
+web/utils/config_parser.py:38: trailing whitespace.
+[32m+[m[32m        }[m[41m[m
+web/utils/config_parser.py:39: trailing whitespace.
+[32m+[m[32m        return self.tokens[m[41m[m
+web/utils/config_parser.py:40: trailing whitespace.
+[32m+[m[41m[m
+web/utils/config_parser.py:41: trailing whitespace.
+[32m+[m[32m# Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+web/utils/config_parser.py:42: trailing whitespace.
+[32m+[m[32m# This Repo Is By @BOT_OWNER26[m[41m [m
+web/utils/config_parser.py:43: trailing whitespace.
+[32m+[m[32m# For Any Kind Of Error Ask Us In Support Group @AV_SUPPORT_GROUP[m[41m[m
+web/utils/custom_dl.py:1: trailing whitespace.
+[32m+[m[32mimport asyncio[m[41m[m
+web/utils/custom_dl.py:2: trailing whitespace.
+[32m+[m[32mimport logging[m[41m[m
+web/utils/custom_dl.py:3: trailing whitespace.
+[32m+[m[32mfrom info import *[m[41m[m
+web/utils/custom_dl.py:4: trailing whitespace.
+[32m+[m[32mfrom typing import Dict, Union[m[41m[m
+web/utils/custom_dl.py:5: trailing whitespace.
+[32m+[m[32mfrom web.server import work_loads[m[41m[m
+web/utils/custom_dl.py:6: trailing whitespace.
+[32m+[m[32mfrom pyrogram import Client, utils, raw[m[41m[m
+web/utils/custom_dl.py:7: trailing whitespace.
+[32m+[m[32mfrom .file_properties import get_file_ids[m[41m[m
+web/utils/custom_dl.py:8: trailing whitespace.
+[32m+[m[32mfrom pyrogram.session import Session, Auth[m[41m[m
+web/utils/custom_dl.py:9: trailing whitespace.
+[32m+[m[32mfrom pyrogram.errors import AuthBytesInvalid[m[41m[m
+web/utils/custom_dl.py:10: trailing whitespace.
+[32m+[m[32mfrom web.server.exceptions import FIleNotFound[m[41m[m
+web/utils/custom_dl.py:11: trailing whitespace.
+[32m+[m[32mfrom pyrogram.file_id import FileId, FileType, ThumbnailSource[m[41m[m
+web/utils/custom_dl.py:12: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:13: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:14: trailing whitespace.
+[32m+[m[32mclass ByteStreamer:[m[41m[m
+web/utils/custom_dl.py:15: trailing whitespace.
+[32m+[m[32m    def __init__(self, client: Client):[m[41m[m
+web/utils/custom_dl.py:16: trailing whitespace.
+[32m+[m[32m        """A custom class that holds the cache of a specific client and class functions.[m[41m[m
+web/utils/custom_dl.py:17: trailing whitespace.
+[32m+[m[32m        attributes:[m[41m[m
+web/utils/custom_dl.py:18: trailing whitespace.
+[32m+[m[32m            client: the client that the cache is for.[m[41m[m
+web/utils/custom_dl.py:19: trailing whitespace.
+[32m+[m[32m            cached_file_ids: a dict of cached file IDs.[m[41m[m
+web/utils/custom_dl.py:20: trailing whitespace.
+[32m+[m[32m            cached_file_properties: a dict of cached file properties.[m[41m[m
+web/utils/custom_dl.py:21: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:22: trailing whitespace.
+[32m+[m[32m        functions:[m[41m[m
+web/utils/custom_dl.py:23: trailing whitespace.
+[32m+[m[32m            generate_file_properties: returns the properties for a media of a specific message contained in Tuple.[m[41m[m
+web/utils/custom_dl.py:24: trailing whitespace.
+[32m+[m[32m            generate_media_session: returns the media session for the DC that contains the media file.[m[41m[m
+web/utils/custom_dl.py:25: trailing whitespace.
+[32m+[m[32m            yield_file: yield a file from telegram servers for streaming.[m[41m[m
+web/utils/custom_dl.py:26: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:27: trailing whitespace.
+[32m+[m[32m        This is a modified version of the <https://github.com/eyaadh/megadlbot_oss/blob/master/mega/telegram/utils/custom_download.py>[m[41m[m
+web/utils/custom_dl.py:28: trailing whitespace.
+[32m+[m[32m        Thanks to Eyaadh <https://github.com/eyaadh>[m[41m[m
+web/utils/custom_dl.py:29: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:30: trailing whitespace.
+[32m+[m[32m        self.clean_timer = 30 * 60[m[41m[m
+web/utils/custom_dl.py:31: trailing whitespace.
+[32m+[m[32m        self.client: Client = client[m[41m[m
+web/utils/custom_dl.py:32: trailing whitespace.
+[32m+[m[32m        self.cached_file_ids: Dict[int, FileId] = {}[m[41m[m
+web/utils/custom_dl.py:33: trailing whitespace.
+[32m+[m[32m        asyncio.create_task(self.clean_cache())[m[41m[m
+web/utils/custom_dl.py:34: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:35: trailing whitespace.
+[32m+[m[32m    async def get_file_properties(self, id: int) -> FileId:[m[41m[m
+web/utils/custom_dl.py:36: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:37: trailing whitespace.
+[32m+[m[32m        Returns the properties of a media of a specific message in a FIleId class.[m[41m[m
+web/utils/custom_dl.py:38: trailing whitespace.
+[32m+[m[32m        if the properties are cached, then it'll return the cached results.[m[41m[m
+web/utils/custom_dl.py:39: trailing whitespace.
+[32m+[m[32m        or it'll generate the properties from the Message ID and cache them.[m[41m[m
+web/utils/custom_dl.py:40: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:41: trailing whitespace.
+[32m+[m[32m        if id not in self.cached_file_ids:[m[41m[m
+web/utils/custom_dl.py:42: trailing whitespace.
+[32m+[m[32m            await self.generate_file_properties(id)[m[41m[m
+web/utils/custom_dl.py:43: trailing whitespace.
+[32m+[m[32m            logging.debug(f"Cached file properties for message with ID {id}")[m[41m[m
+web/utils/custom_dl.py:44: trailing whitespace.
+[32m+[m[32m        return self.cached_file_ids[id][m[41m[m
+web/utils/custom_dl.py:45: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:46: trailing whitespace.
+[32m+[m[32m    async def generate_file_properties(self, id: int) -> FileId:[m[41m[m
+web/utils/custom_dl.py:47: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:48: trailing whitespace.
+[32m+[m[32m        Generates the properties of a media file on a specific message.[m[41m[m
+web/utils/custom_dl.py:49: trailing whitespace.
+[32m+[m[32m        returns ths properties in a FIleId class.[m[41m[m
+web/utils/custom_dl.py:50: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:51: trailing whitespace.
+[32m+[m[32m        file_id = await get_file_ids(self.client, BIN_CHANNEL, id)[m[41m[m
+web/utils/custom_dl.py:52: trailing whitespace.
+[32m+[m[32m        logging.debug(f"Generated file ID and Unique ID for message with ID {id}")[m[41m[m
+web/utils/custom_dl.py:53: trailing whitespace.
+[32m+[m[32m        if not file_id:[m[41m[m
+web/utils/custom_dl.py:54: trailing whitespace.
+[32m+[m[32m            logging.debug(f"Message with ID {id} not found")[m[41m[m
+web/utils/custom_dl.py:55: trailing whitespace.
+[32m+[m[32m            raise FIleNotFound[m[41m[m
+web/utils/custom_dl.py:56: trailing whitespace.
+[32m+[m[32m        self.cached_file_ids[id] = file_id[m[41m[m
+web/utils/custom_dl.py:57: trailing whitespace.
+[32m+[m[32m        logging.debug(f"Cached media message with ID {id}")[m[41m[m
+web/utils/custom_dl.py:58: trailing whitespace.
+[32m+[m[32m        return self.cached_file_ids[id][m[41m[m
+web/utils/custom_dl.py:59: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:60: trailing whitespace.
+[32m+[m[32m    async def generate_media_session(self, client: Client, file_id: FileId) -> Session:[m[41m[m
+web/utils/custom_dl.py:61: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:62: trailing whitespace.
+[32m+[m[32m        Generates the media session for the DC that contains the media file.[m[41m[m
+web/utils/custom_dl.py:63: trailing whitespace.
+[32m+[m[32m        This is required for getting the bytes from Telegram servers.[m[41m[m
+web/utils/custom_dl.py:64: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:65: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:66: trailing whitespace.
+[32m+[m[32m        media_session = client.media_sessions.get(file_id.dc_id, None)[m[41m[m
+web/utils/custom_dl.py:67: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:68: trailing whitespace.
+[32m+[m[32m        if media_session is None:[m[41m[m
+web/utils/custom_dl.py:69: trailing whitespace.
+[32m+[m[32m            if file_id.dc_id != await client.storage.dc_id():[m[41m[m
+web/utils/custom_dl.py:70: trailing whitespace.
+[32m+[m[32m                media_session = Session([m[41m[m
+web/utils/custom_dl.py:71: trailing whitespace.
+[32m+[m[32m                    client,[m[41m[m
+web/utils/custom_dl.py:72: trailing whitespace.
+[32m+[m[32m                    file_id.dc_id,[m[41m[m
+web/utils/custom_dl.py:73: trailing whitespace.
+[32m+[m[32m                    await Auth([m[41m[m
+web/utils/custom_dl.py:74: trailing whitespace.
+[32m+[m[32m                        client, file_id.dc_id, await client.storage.test_mode()[m[41m[m
+web/utils/custom_dl.py:75: trailing whitespace.
+[32m+[m[32m                    ).create(),[m[41m[m
+web/utils/custom_dl.py:76: trailing whitespace.
+[32m+[m[32m                    await client.storage.test_mode(),[m[41m[m
+web/utils/custom_dl.py:77: trailing whitespace.
+[32m+[m[32m                    is_media=True,[m[41m[m
+web/utils/custom_dl.py:78: trailing whitespace.
+[32m+[m[32m                )[m[41m[m
+web/utils/custom_dl.py:79: trailing whitespace.
+[32m+[m[32m                await media_session.start()[m[41m[m
+web/utils/custom_dl.py:80: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:81: trailing whitespace.
+[32m+[m[32m                for _ in range(6):[m[41m[m
+web/utils/custom_dl.py:82: trailing whitespace.
+[32m+[m[32m                    exported_auth = await client.invoke([m[41m[m
+web/utils/custom_dl.py:83: trailing whitespace.
+[32m+[m[32m                        raw.functions.auth.ExportAuthorization(dc_id=file_id.dc_id)[m[41m[m
+web/utils/custom_dl.py:84: trailing whitespace.
+[32m+[m[32m                    )[m[41m[m
+web/utils/custom_dl.py:85: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:86: trailing whitespace.
+[32m+[m[32m                    try:[m[41m[m
+web/utils/custom_dl.py:87: trailing whitespace.
+[32m+[m[32m                        await media_session.send([m[41m[m
+web/utils/custom_dl.py:88: trailing whitespace.
+[32m+[m[32m                            raw.functions.auth.ImportAuthorization([m[41m[m
+web/utils/custom_dl.py:89: trailing whitespace.
+[32m+[m[32m                                id=exported_auth.id, bytes=exported_auth.bytes[m[41m[m
+web/utils/custom_dl.py:90: trailing whitespace.
+[32m+[m[32m                            )[m[41m[m
+web/utils/custom_dl.py:91: trailing whitespace.
+[32m+[m[32m                        )[m[41m[m
+web/utils/custom_dl.py:92: trailing whitespace.
+[32m+[m[32m                        break[m[41m[m
+web/utils/custom_dl.py:93: trailing whitespace.
+[32m+[m[32m                    except AuthBytesInvalid:[m[41m[m
+web/utils/custom_dl.py:94: trailing whitespace.
+[32m+[m[32m                        logging.debug([m[41m[m
+web/utils/custom_dl.py:95: trailing whitespace.
+[32m+[m[32m                            f"Invalid authorization bytes for DC {file_id.dc_id}"[m[41m[m
+web/utils/custom_dl.py:96: trailing whitespace.
+[32m+[m[32m                        )[m[41m[m
+web/utils/custom_dl.py:97: trailing whitespace.
+[32m+[m[32m                        continue[m[41m[m
+web/utils/custom_dl.py:98: trailing whitespace.
+[32m+[m[32m                else:[m[41m[m
+web/utils/custom_dl.py:99: trailing whitespace.
+[32m+[m[32m                    await media_session.stop()[m[41m[m
+web/utils/custom_dl.py:100: trailing whitespace.
+[32m+[m[32m                    raise AuthBytesInvalid[m[41m[m
+web/utils/custom_dl.py:101: trailing whitespace.
+[32m+[m[32m            else:[m[41m[m
+web/utils/custom_dl.py:102: trailing whitespace.
+[32m+[m[32m                media_session = Session([m[41m[m
+web/utils/custom_dl.py:103: trailing whitespace.
+[32m+[m[32m                    client,[m[41m[m
+web/utils/custom_dl.py:104: trailing whitespace.
+[32m+[m[32m                    file_id.dc_id,[m[41m[m
+web/utils/custom_dl.py:105: trailing whitespace.
+[32m+[m[32m                    await client.storage.auth_key(),[m[41m[m
+web/utils/custom_dl.py:106: trailing whitespace.
+[32m+[m[32m                    await client.storage.test_mode(),[m[41m[m
+web/utils/custom_dl.py:107: trailing whitespace.
+[32m+[m[32m                    is_media=True,[m[41m[m
+web/utils/custom_dl.py:108: trailing whitespace.
+[32m+[m[32m                )[m[41m[m
+web/utils/custom_dl.py:109: trailing whitespace.
+[32m+[m[32m                await media_session.start()[m[41m[m
+web/utils/custom_dl.py:110: trailing whitespace.
+[32m+[m[32m            logging.debug(f"Created media session for DC {file_id.dc_id}")[m[41m[m
+web/utils/custom_dl.py:111: trailing whitespace.
+[32m+[m[32m            client.media_sessions[file_id.dc_id] = media_session[m[41m[m
+web/utils/custom_dl.py:112: trailing whitespace.
+[32m+[m[32m        else:[m[41m[m
+web/utils/custom_dl.py:113: trailing whitespace.
+[32m+[m[32m            logging.debug(f"Using cached media session for DC {file_id.dc_id}")[m[41m[m
+web/utils/custom_dl.py:114: trailing whitespace.
+[32m+[m[32m        return media_session[m[41m[m
+web/utils/custom_dl.py:115: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:116: trailing whitespace.
+[32m+[m[32m    @staticmethod[m[41m[m
+web/utils/custom_dl.py:117: trailing whitespace.
+[32m+[m[32m    async def get_location(file_id: FileId) -> Union[[m[41m[m
+web/utils/custom_dl.py:118: trailing whitespace.
+[32m+[m[32m        raw.types.InputPhotoFileLocation,[m[41m[m
+web/utils/custom_dl.py:119: trailing whitespace.
+[32m+[m[32m        raw.types.InputDocumentFileLocation,[m[41m[m
+web/utils/custom_dl.py:120: trailing whitespace.
+[32m+[m[32m        raw.types.InputPeerPhotoFileLocation,[m[41m[m
+web/utils/custom_dl.py:121: trailing whitespace.
+[32m+[m[32m    ]:[m[41m[m
+web/utils/custom_dl.py:122: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:123: trailing whitespace.
+[32m+[m[32m        Returns the file location for the media file.[m[41m[m
+web/utils/custom_dl.py:124: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:125: trailing whitespace.
+[32m+[m[32m        file_type = file_id.file_type[m[41m[m
+web/utils/custom_dl.py:126: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:127: trailing whitespace.
+[32m+[m[32m        if file_type == FileType.CHAT_PHOTO:[m[41m[m
+web/utils/custom_dl.py:128: trailing whitespace.
+[32m+[m[32m            if file_id.chat_id > 0:[m[41m[m
+web/utils/custom_dl.py:129: trailing whitespace.
+[32m+[m[32m                peer = raw.types.InputPeerUser([m[41m[m
+web/utils/custom_dl.py:130: trailing whitespace.
+[32m+[m[32m                    user_id=file_id.chat_id, access_hash=file_id.chat_access_hash[m[41m[m
+web/utils/custom_dl.py:131: trailing whitespace.
+[32m+[m[32m                )[m[41m[m
+web/utils/custom_dl.py:132: trailing whitespace.
+[32m+[m[32m            else:[m[41m[m
+web/utils/custom_dl.py:133: trailing whitespace.
+[32m+[m[32m                if file_id.chat_access_hash == 0:[m[41m[m
+web/utils/custom_dl.py:134: trailing whitespace.
+[32m+[m[32m                    peer = raw.types.InputPeerChat(chat_id=-file_id.chat_id)[m[41m[m
+web/utils/custom_dl.py:135: trailing whitespace.
+[32m+[m[32m                else:[m[41m[m
+web/utils/custom_dl.py:136: trailing whitespace.
+[32m+[m[32m                    peer = raw.types.InputPeerChannel([m[41m[m
+web/utils/custom_dl.py:137: trailing whitespace.
+[32m+[m[32m                        channel_id=utils.get_channel_id(file_id.chat_id),[m[41m[m
+web/utils/custom_dl.py:138: trailing whitespace.
+[32m+[m[32m                        access_hash=file_id.chat_access_hash,[m[41m[m
+web/utils/custom_dl.py:139: trailing whitespace.
+[32m+[m[32m                    )[m[41m[m
+web/utils/custom_dl.py:140: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:141: trailing whitespace.
+[32m+[m[32m            location = raw.types.InputPeerPhotoFileLocation([m[41m[m
+web/utils/custom_dl.py:142: trailing whitespace.
+[32m+[m[32m                peer=peer,[m[41m[m
+web/utils/custom_dl.py:143: trailing whitespace.
+[32m+[m[32m                volume_id=file_id.volume_id,[m[41m[m
+web/utils/custom_dl.py:144: trailing whitespace.
+[32m+[m[32m                local_id=file_id.local_id,[m[41m[m
+web/utils/custom_dl.py:145: trailing whitespace.
+[32m+[m[32m                big=file_id.thumbnail_source == ThumbnailSource.CHAT_PHOTO_BIG,[m[41m[m
+web/utils/custom_dl.py:146: trailing whitespace.
+[32m+[m[32m            )[m[41m[m
+web/utils/custom_dl.py:147: trailing whitespace.
+[32m+[m[32m        elif file_type == FileType.PHOTO:[m[41m[m
+web/utils/custom_dl.py:148: trailing whitespace.
+[32m+[m[32m            location = raw.types.InputPhotoFileLocation([m[41m[m
+web/utils/custom_dl.py:149: trailing whitespace.
+[32m+[m[32m                id=file_id.media_id,[m[41m[m
+web/utils/custom_dl.py:150: trailing whitespace.
+[32m+[m[32m                access_hash=file_id.access_hash,[m[41m[m
+web/utils/custom_dl.py:151: trailing whitespace.
+[32m+[m[32m                file_reference=file_id.file_reference,[m[41m[m
+web/utils/custom_dl.py:152: trailing whitespace.
+[32m+[m[32m                thumb_size=file_id.thumbnail_size,[m[41m[m
+web/utils/custom_dl.py:153: trailing whitespace.
+[32m+[m[32m            )[m[41m[m
+web/utils/custom_dl.py:154: trailing whitespace.
+[32m+[m[32m        else:[m[41m[m
+web/utils/custom_dl.py:155: trailing whitespace.
+[32m+[m[32m            location = raw.types.InputDocumentFileLocation([m[41m[m
+web/utils/custom_dl.py:156: trailing whitespace.
+[32m+[m[32m                id=file_id.media_id,[m[41m[m
+web/utils/custom_dl.py:157: trailing whitespace.
+[32m+[m[32m                access_hash=file_id.access_hash,[m[41m[m
+web/utils/custom_dl.py:158: trailing whitespace.
+[32m+[m[32m                file_reference=file_id.file_reference,[m[41m[m
+web/utils/custom_dl.py:159: trailing whitespace.
+[32m+[m[32m                thumb_size=file_id.thumbnail_size,[m[41m[m
+web/utils/custom_dl.py:160: trailing whitespace.
+[32m+[m[32m            )[m[41m[m
+web/utils/custom_dl.py:161: trailing whitespace.
+[32m+[m[32m        return location[m[41m[m
+web/utils/custom_dl.py:162: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:163: trailing whitespace.
+[32m+[m[32m    async def yield_file([m[41m[m
+web/utils/custom_dl.py:164: trailing whitespace.
+[32m+[m[32m        self,[m[41m[m
+web/utils/custom_dl.py:165: trailing whitespace.
+[32m+[m[32m        file_id: FileId,[m[41m[m
+web/utils/custom_dl.py:166: trailing whitespace.
+[32m+[m[32m        index: int,[m[41m[m
+web/utils/custom_dl.py:167: trailing whitespace.
+[32m+[m[32m        offset: int,[m[41m[m
+web/utils/custom_dl.py:168: trailing whitespace.
+[32m+[m[32m        first_part_cut: int,[m[41m[m
+web/utils/custom_dl.py:169: trailing whitespace.
+[32m+[m[32m        last_part_cut: int,[m[41m[m
+web/utils/custom_dl.py:170: trailing whitespace.
+[32m+[m[32m        part_count: int,[m[41m[m
+web/utils/custom_dl.py:171: trailing whitespace.
+[32m+[m[32m        chunk_size: int,[m[41m[m
+web/utils/custom_dl.py:172: trailing whitespace.
+[32m+[m[32m    ) -> Union[str, None]:[m[41m[m
+web/utils/custom_dl.py:173: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:174: trailing whitespace.
+[32m+[m[32m        Custom generator that yields the bytes of the media file.[m[41m[m
+web/utils/custom_dl.py:175: trailing whitespace.
+[32m+[m[32m        Modded from <https://github.com/eyaadh/megadlbot_oss/blob/master/mega/telegram/utils/custom_download.py#L20>[m[41m[m
+web/utils/custom_dl.py:176: trailing whitespace.
+[32m+[m[32m        Thanks to Eyaadh <https://github.com/eyaadh>[m[41m[m
+web/utils/custom_dl.py:177: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:178: trailing whitespace.
+[32m+[m[32m        client = self.client[m[41m[m
+web/utils/custom_dl.py:179: trailing whitespace.
+[32m+[m[32m        work_loads[index] += 1[m[41m[m
+web/utils/custom_dl.py:180: trailing whitespace.
+[32m+[m[32m        logging.debug(f"Starting to yielding file with client {index}.")[m[41m[m
+web/utils/custom_dl.py:181: trailing whitespace.
+[32m+[m[32m        media_session = await self.generate_media_session(client, file_id)[m[41m[m
+web/utils/custom_dl.py:182: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:183: trailing whitespace.
+[32m+[m[32m        current_part = 1[m[41m[m
+web/utils/custom_dl.py:184: trailing whitespace.
+[32m+[m[32m        location = await self.get_location(file_id)[m[41m[m
+web/utils/custom_dl.py:185: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:186: trailing whitespace.
+[32m+[m[32m        try:[m[41m[m
+web/utils/custom_dl.py:187: trailing whitespace.
+[32m+[m[32m            r = await media_session.send([m[41m[m
+web/utils/custom_dl.py:188: trailing whitespace.
+[32m+[m[32m                raw.functions.upload.GetFile([m[41m[m
+web/utils/custom_dl.py:189: trailing whitespace.
+[32m+[m[32m                    location=location, offset=offset, limit=chunk_size[m[41m[m
+web/utils/custom_dl.py:190: trailing whitespace.
+[32m+[m[32m                ),[m[41m[m
+web/utils/custom_dl.py:191: trailing whitespace.
+[32m+[m[32m            )[m[41m[m
+web/utils/custom_dl.py:192: trailing whitespace.
+[32m+[m[32m            if isinstance(r, raw.types.upload.File):[m[41m[m
+web/utils/custom_dl.py:193: trailing whitespace.
+[32m+[m[32m                while True:[m[41m[m
+web/utils/custom_dl.py:194: trailing whitespace.
+[32m+[m[32m                    chunk = r.bytes[m[41m[m
+web/utils/custom_dl.py:195: trailing whitespace.
+[32m+[m[32m                    if not chunk:[m[41m[m
+web/utils/custom_dl.py:196: trailing whitespace.
+[32m+[m[32m                        break[m[41m[m
+web/utils/custom_dl.py:197: trailing whitespace.
+[32m+[m[32m                    elif part_count == 1:[m[41m[m
+web/utils/custom_dl.py:198: trailing whitespace.
+[32m+[m[32m                        yield chunk[first_part_cut:last_part_cut][m[41m[m
+web/utils/custom_dl.py:199: trailing whitespace.
+[32m+[m[32m                    elif current_part == 1:[m[41m[m
+web/utils/custom_dl.py:200: trailing whitespace.
+[32m+[m[32m                        yield chunk[first_part_cut:][m[41m[m
+web/utils/custom_dl.py:201: trailing whitespace.
+[32m+[m[32m                    elif current_part == part_count:[m[41m[m
+web/utils/custom_dl.py:202: trailing whitespace.
+[32m+[m[32m                        yield chunk[:last_part_cut][m[41m[m
+web/utils/custom_dl.py:203: trailing whitespace.
+[32m+[m[32m                    else:[m[41m[m
+web/utils/custom_dl.py:204: trailing whitespace.
+[32m+[m[32m                        yield chunk[m[41m[m
+web/utils/custom_dl.py:205: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:206: trailing whitespace.
+[32m+[m[32m                    current_part += 1[m[41m[m
+web/utils/custom_dl.py:207: trailing whitespace.
+[32m+[m[32m                    offset += chunk_size[m[41m[m
+web/utils/custom_dl.py:208: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:209: trailing whitespace.
+[32m+[m[32m                    if current_part > part_count:[m[41m[m
+web/utils/custom_dl.py:210: trailing whitespace.
+[32m+[m[32m                        break[m[41m[m
+web/utils/custom_dl.py:211: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:212: trailing whitespace.
+[32m+[m[32m                    r = await media_session.send([m[41m[m
+web/utils/custom_dl.py:213: trailing whitespace.
+[32m+[m[32m                        raw.functions.upload.GetFile([m[41m[m
+web/utils/custom_dl.py:214: trailing whitespace.
+[32m+[m[32m                            location=location, offset=offset, limit=chunk_size[m[41m[m
+web/utils/custom_dl.py:215: trailing whitespace.
+[32m+[m[32m                        ),[m[41m[m
+web/utils/custom_dl.py:216: trailing whitespace.
+[32m+[m[32m                    )[m[41m[m
+web/utils/custom_dl.py:217: trailing whitespace.
+[32m+[m[32m        except (TimeoutError, AttributeError):[m[41m[m
+web/utils/custom_dl.py:218: trailing whitespace.
+[32m+[m[32m            pass[m[41m[m
+web/utils/custom_dl.py:219: trailing whitespace.
+[32m+[m[32m        finally:[m[41m[m
+web/utils/custom_dl.py:220: trailing whitespace.
+[32m+[m[32m            logging.debug("Finished yielding file with {current_part} parts.")[m[41m[m
+web/utils/custom_dl.py:221: trailing whitespace.
+[32m+[m[32m            work_loads[index] -= 1[m[41m[m
+web/utils/custom_dl.py:222: trailing whitespace.
+[32m+[m[41m[m
+web/utils/custom_dl.py:223: trailing whitespace.
+[32m+[m[32m    async def clean_cache(self) -> None:[m[41m[m
+web/utils/custom_dl.py:224: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:225: trailing whitespace.
+[32m+[m[32m        function to clean the cache to reduce memory usage[m[41m[m
+web/utils/custom_dl.py:226: trailing whitespace.
+[32m+[m[32m        """[m[41m[m
+web/utils/custom_dl.py:227: trailing whitespace.
+[32m+[m[32m        while True:[m[41m[m
+web/utils/custom_dl.py:228: trailing whitespace.
+[32m+[m[32m            await asyncio.sleep(self.clean_timer)[m[41m[m
+web/utils/custom_dl.py:229: trailing whitespace.
+[32m+[m[32m            self.cached_file_ids.clear()[m[41m[m
+web/utils/custom_dl.py:230: trailing whitespace.
+[32m+[m[32m            logging.debug("Cleaned the cache")[m[41m[m
+web/utils/file_properties.py:1: trailing whitespace.
+[32m+[m[32mfrom pyrogram import Client[m[41m[m
+web/utils/file_properties.py:2: trailing whitespace.
+[32m+[m[32mfrom typing import Any, Optional[m[41m[m
+web/utils/file_properties.py:3: trailing whitespace.
+[32m+[m[32mfrom pyrogram.types import Message[m[41m[m
+web/utils/file_properties.py:4: trailing whitespace.
+[32m+[m[32mfrom pyrogram.file_id import FileId[m[41m[m
+web/utils/file_properties.py:5: trailing whitespace.
+[32m+[m[32mfrom pyrogram.raw.types.messages import Messages[m[41m[m
+web/utils/file_properties.py:6: trailing whitespace.
+[32m+[m[32mimport logging[m[41m[m
+web/utils/file_properties.py:7: trailing whitespace.
+[32m+[m[32mfrom web.server.exceptions import FIleNotFound[m[41m[m
+web/utils/file_properties.py:8: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:9: trailing whitespace.
+[32m+[m[32m# ✅ Exception Definitions (Fixed)[m[41m[m
+web/utils/file_properties.py:10: trailing whitespace.
+[32m+[m[32mclass InvalidHash(Exception):[m[41m[m
+web/utils/file_properties.py:11: trailing whitespace.
+[32m+[m[32m    def __init__(self, message: str = "Invalid hash"):[m[41m[m
+web/utils/file_properties.py:12: trailing whitespace.
+[32m+[m[32m        self.message = message[m[41m[m
+web/utils/file_properties.py:13: trailing whitespace.
+[32m+[m[32m        super().__init__(self.message)[m[41m[m
+web/utils/file_properties.py:14: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:15: trailing whitespace.
+[32m+[m[32m# Alias: web/stream_routes.py catches FIleNotFound (web.server.exceptions) to answer 404,[m[41m[m
+web/utils/file_properties.py:16: trailing whitespace.
+[32m+[m[32m# so get_file_ids must raise that very class (a separate class made missing files return 500).[m[41m[m
+web/utils/file_properties.py:17: trailing whitespace.
+[32m+[m[32mFileNotFound = FIleNotFound[m[41m[m
+web/utils/file_properties.py:18: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:19: trailing whitespace.
+[32m+[m[32m# ✅ Media Extractor Function[m[41m[m
+web/utils/file_properties.py:20: trailing whitespace.
+[32m+[m[32mdef get_media_from_message(message: "Message") -> Optional[Any]:[m[41m[m
+web/utils/file_properties.py:21: trailing whitespace.
+[32m+[m[32m    media_types = ([m[41m[m
+web/utils/file_properties.py:22: trailing whitespace.
+[32m+[m[32m        "audio",[m[41m[m
+web/utils/file_properties.py:23: trailing whitespace.
+[32m+[m[32m        "document",[m[41m[m
+web/utils/file_properties.py:24: trailing whitespace.
+[32m+[m[32m        "photo",[m[41m[m
+web/utils/file_properties.py:25: trailing whitespace.
+[32m+[m[32m        "sticker",[m[41m[m
+web/utils/file_properties.py:26: trailing whitespace.
+[32m+[m[32m        "animation",[m[41m[m
+web/utils/file_properties.py:27: trailing whitespace.
+[32m+[m[32m        "video",[m[41m[m
+web/utils/file_properties.py:28: trailing whitespace.
+[32m+[m[32m        "voice",[m[41m[m
+web/utils/file_properties.py:29: trailing whitespace.
+[32m+[m[32m        "video_note",[m[41m[m
+web/utils/file_properties.py:30: trailing whitespace.
+[32m+[m[32m    )[m[41m[m
+web/utils/file_properties.py:31: trailing whitespace.
+[32m+[m[32m    for attr in media_types:[m[41m[m
+web/utils/file_properties.py:32: trailing whitespace.
+[32m+[m[32m        media = getattr(message, attr, None)[m[41m[m
+web/utils/file_properties.py:33: trailing whitespace.
+[32m+[m[32m        if media:[m[41m[m
+web/utils/file_properties.py:34: trailing whitespace.
+[32m+[m[32m            return media[m[41m[m
+web/utils/file_properties.py:35: trailing whitespace.
+[32m+[m[32m    return None[m[41m[m
+web/utils/file_properties.py:36: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:37: trailing whitespace.
+[32m+[m[32m# ✅ File ID Parser[m[41m[m
+web/utils/file_properties.py:38: trailing whitespace.
+[32m+[m[32masync def parse_file_id(message: "Message") -> Optional[FileId]:[m[41m[m
+web/utils/file_properties.py:39: trailing whitespace.
+[32m+[m[32m    media = get_media_from_message(message)[m[41m[m
+web/utils/file_properties.py:40: trailing whitespace.
+[32m+[m[32m    if media and getattr(media, "file_id", None):[m[41m[m
+web/utils/file_properties.py:41: trailing whitespace.
+[32m+[m[32m        return FileId.decode(media.file_id)[m[41m[m
+web/utils/file_properties.py:42: trailing whitespace.
+[32m+[m[32m    return None[m[41m[m
+web/utils/file_properties.py:43: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:44: trailing whitespace.
+[32m+[m[32m# ✅ File Unique ID Parser[m[41m[m
+web/utils/file_properties.py:45: trailing whitespace.
+[32m+[m[32masync def parse_file_unique_id(message: "Message") -> Optional[str]:[m[41m[m
+web/utils/file_properties.py:46: trailing whitespace.
+[32m+[m[32m    media = get_media_from_message(message)[m[41m[m
+web/utils/file_properties.py:47: trailing whitespace.
+[32m+[m[32m    if media:[m[41m[m
+web/utils/file_properties.py:48: trailing whitespace.
+[32m+[m[32m        return getattr(media, "file_unique_id", None)[m[41m[m
+web/utils/file_properties.py:49: trailing whitespace.
+[32m+[m[32m    return None[m[41m[m
+web/utils/file_properties.py:50: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:51: trailing whitespace.
+[32m+[m[32m# ✅ Main Function to Extract File Info[m[41m[m
+web/utils/file_properties.py:52: trailing whitespace.
+[32m+[m[32masync def get_file_ids(client: Client, chat_id: int, id: int) -> Optional[FileId]:[m[41m[m
+web/utils/file_properties.py:53: trailing whitespace.
+[32m+[m[32m    try:[m[41m[m
+web/utils/file_properties.py:54: trailing whitespace.
+[32m+[m[32m        message = await client.get_messages(chat_id, id)[m[41m[m
+web/utils/file_properties.py:55: trailing whitespace.
+[32m+[m[32m    except Exception as e:[m[41m[m
+web/utils/file_properties.py:56: trailing whitespace.
+[32m+[m[32m        logging.error(f"Error getting message: {e}")[m[41m[m
+web/utils/file_properties.py:57: trailing whitespace.
+[32m+[m[32m        raise FileNotFound("Message could not be fetched from Telegram")[m[41m[m
+web/utils/file_properties.py:58: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:59: trailing whitespace.
+[32m+[m[32m    if not message or message.empty:[m[41m[m
+web/utils/file_properties.py:60: trailing whitespace.
+[32m+[m[32m        raise FileNotFound("Message is empty or invalid")[m[41m[m
+web/utils/file_properties.py:61: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:62: trailing whitespace.
+[32m+[m[32m    media = get_media_from_message(message)[m[41m[m
+web/utils/file_properties.py:63: trailing whitespace.
+[32m+[m[32m    if not media:[m[41m[m
+web/utils/file_properties.py:64: trailing whitespace.
+[32m+[m[32m        raise FileNotFound("No media found in message")[m[41m[m
+web/utils/file_properties.py:65: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:66: trailing whitespace.
+[32m+[m[32m    file_id = await parse_file_id(message)[m[41m[m
+web/utils/file_properties.py:67: trailing whitespace.
+[32m+[m[32m    file_unique_id = await parse_file_unique_id(message)[m[41m[m
+web/utils/file_properties.py:68: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:69: trailing whitespace.
+[32m+[m[32m    if not file_id:[m[41m[m
+web/utils/file_properties.py:70: trailing whitespace.
+[32m+[m[32m        raise FileNotFound("File ID could not be parsed")[m[41m[m
+web/utils/file_properties.py:71: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:72: trailing whitespace.
+[32m+[m[32m    # ✅ Set file properties safely[m[41m[m
+web/utils/file_properties.py:73: trailing whitespace.
+[32m+[m[32m    setattr(file_id, "file_size", getattr(media, "file_size", 0))[m[41m[m
+web/utils/file_properties.py:74: trailing whitespace.
+[32m+[m[32m    setattr(file_id, "mime_type", getattr(media, "mime_type", "application/octet-stream"))[m[41m[m
+web/utils/file_properties.py:75: trailing whitespace.
+[32m+[m[32m    setattr(file_id, "file_name", getattr(media, "file_name", "Unnamed"))[m[41m[m
+web/utils/file_properties.py:76: trailing whitespace.
+[32m+[m[32m    setattr(file_id, "unique_id", file_unique_id or "XXXXXX")[m[41m[m
+web/utils/file_properties.py:77: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:78: trailing whitespace.
+[32m+[m[32m    return file_id[m[41m[m
+web/utils/file_properties.py:79: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:80: trailing whitespace.
+[32m+[m[32m# ✅ Generate 6-digit Hash[m[41m[m
+web/utils/file_properties.py:81: trailing whitespace.
+[32m+[m[32mdef get_hash(media_msg: Message) -> str:[m[41m[m
+web/utils/file_properties.py:82: trailing whitespace.
+[32m+[m[32m    media = get_media_from_message(media_msg)[m[41m[m
+web/utils/file_properties.py:83: trailing whitespace.
+[32m+[m[32m    if media:[m[41m[m
+web/utils/file_properties.py:84: trailing whitespace.
+[32m+[m[32m        return getattr(media, "file_unique_id", "")[:6][m[41m[m
+web/utils/file_properties.py:85: trailing whitespace.
+[32m+[m[32m    return "000000"[m[41m[m
+web/utils/file_properties.py:86: trailing whitespace.
+[32m+[m[41m[m
+web/utils/file_properties.py:87: trailing whitespace.
+[32m+[m[32m#Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+web/utils/file_properties.py:88: trailing whitespace.
+[32m+[m[32m#This Repo Is By @BOT_OWNER26[m[41m [m
+web/utils/file_properties.py:89: trailing whitespace.
+[32m+[m[32m#For Any Kind Of Error Ask Us In Support Group @AV_SUPPORT_GROUP[m[41m[m
+web/utils/render_template.py:1: trailing whitespace.
+[32m+[m[32mimport jinja2[m[41m[m
+web/utils/render_template.py:2: trailing whitespace.
+[32m+[m[32mimport aiofiles[m[41m[m
+web/utils/render_template.py:3: trailing whitespace.
+[32m+[m[32mimport os[m[41m[m
+web/utils/render_template.py:4: trailing whitespace.
+[32m+[m[32mimport urllib.parse[m[41m[m
+web/utils/render_template.py:5: trailing whitespace.
+[32m+[m[32mimport logging[m[41m[m
+web/utils/render_template.py:6: trailing whitespace.
+[32m+[m[32mimport aiohttp[m[41m[m
+web/utils/render_template.py:7: trailing whitespace.
+[32m+[m[32mfrom web.utils.Template import avbotz_template[m[41m[m
+web/utils/render_template.py:8: trailing whitespace.
+[32m+[m[32mfrom info import *[m[41m[m
+web/utils/render_template.py:9: trailing whitespace.
+[32m+[m[32mfrom web.server import Webavbot[m[41m[m
+web/utils/render_template.py:10: trailing whitespace.
+[32m+[m[32mfrom utils import get_size[m[41m[m
+web/utils/render_template.py:11: trailing whitespace.
+[32m+[m[32mfrom web.utils.file_properties import get_file_ids[m[41m[m
+web/utils/render_template.py:12: trailing whitespace.
+[32m+[m[32mfrom web.server.exceptions import InvalidHash[m[41m[m
+web/utils/render_template.py:13: trailing whitespace.
+[32m+[m[32mfrom links import is_playable[m[41m[m
+web/utils/render_template.py:14: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:15: trailing whitespace.
+[32m+[m[32m# Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+web/utils/render_template.py:16: trailing whitespace.
+[32m+[m[32m# This Repo Is By @BOT_OWNER26[m[41m [m
+web/utils/render_template.py:17: trailing whitespace.
+[32m+[m[32m# For Any Kind Of Error Ask Us In Support Group @AV_SUPPORT_GROUP[m[41m[m
+web/utils/render_template.py:18: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:19: trailing whitespace.
+[32m+[m[32masync def render_page(id: str, secure_hash: str, src: str = None, page: str = "watch") -> str:[m[41m[m
+web/utils/render_template.py:20: trailing whitespace.
+[32m+[m[32m    # Step 1: Fetch Telegram file and metadata[m[41m[m
+web/utils/render_template.py:21: trailing whitespace.
+[32m+[m[32m    try:[m[41m[m
+web/utils/render_template.py:22: trailing whitespace.
+[32m+[m[32m        file = await Webavbot.get_messages(int(BIN_CHANNEL), int(id))[m[41m[m
+web/utils/render_template.py:23: trailing whitespace.
+[32m+[m[32m        file_data = await get_file_ids(Webavbot, int(BIN_CHANNEL), int(id))[m[41m[m
+web/utils/render_template.py:24: trailing whitespace.
+[32m+[m[32m    except Exception as e:[m[41m[m
+web/utils/render_template.py:25: trailing whitespace.
+[32m+[m[32m        logging.error(f"Error fetching file info: {e}")[m[41m[m
+web/utils/render_template.py:26: trailing whitespace.
+[32m+[m[32m        raise[m[41m[m
+web/utils/render_template.py:27: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:28: trailing whitespace.
+[32m+[m[32m    # Step 2: Validate secure_hash[m[41m[m
+web/utils/render_template.py:29: trailing whitespace.
+[32m+[m[32m    if file_data.unique_id[:6] != secure_hash:[m[41m[m
+web/utils/render_template.py:30: trailing whitespace.
+[32m+[m[32m        logging.debug(f"link hash: {secure_hash} - {file_data.unique_id[:6]}")[m[41m[m
+web/utils/render_template.py:31: trailing whitespace.
+[32m+[m[32m        logging.debug(f"Invalid hash for message with - ID {id}")[m[41m[m
+web/utils/render_template.py:32: trailing whitespace.
+[32m+[m[32m        raise InvalidHash[m[41m[m
+web/utils/render_template.py:33: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:34: trailing whitespace.
+[32m+[m[32m    # Step 3: Construct file URL (same builder as the bot links, so paths are always joined correctly)[m[41m[m
+web/utils/render_template.py:35: trailing whitespace.
+[32m+[m[32m    src = build_url(str(id), {"hash": secure_hash})[m[41m[m
+web/utils/render_template.py:36: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:37: trailing whitespace.
+[32m+[m[32m    # Step 4: Determine file tag and get size[m[41m[m
+web/utils/render_template.py:38: trailing whitespace.
+[32m+[m[32m    tag = file_data.mime_type.split("/")[0].strip()[m[41m[m
+web/utils/render_template.py:39: trailing whitespace.
+[32m+[m[32m    file_size = get_size(file_data.file_size)[m[41m[m
+web/utils/render_template.py:40: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:41: trailing whitespace.
+[32m+[m[32m    if page == "watch" and (tag in ["video", "audio"] or is_playable(file_data.file_name, file_data.mime_type)):[m[41m[m
+web/utils/render_template.py:42: trailing whitespace.
+[32m+[m[32m        template_file = os.path.join("web", "template", "webav.html")[m[41m[m
+web/utils/render_template.py:43: trailing whitespace.
+[32m+[m[32m    else:[m[41m[m
+web/utils/render_template.py:44: trailing whitespace.
+[32m+[m[32m        template_file = os.path.join("web", "template", "dl.html")[m[41m[m
+web/utils/render_template.py:45: trailing whitespace.
+[32m+[m[32m        # file_size already comes from Telegram metadata; requesting our own public URL here[m[41m[m
+web/utils/render_template.py:46: trailing whitespace.
+[32m+[m[32m        # started a full Telegram download on every page view and failed on proxy/SSL misconfig.[m[41m[m
+web/utils/render_template.py:47: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:48: trailing whitespace.
+[32m+[m[32m    # Step 5: Read the template file asynchronously[m[41m[m
+web/utils/render_template.py:49: trailing whitespace.
+[32m+[m[32m    try:[m[41m[m
+web/utils/render_template.py:50: trailing whitespace.
+[32m+[m[32m        async with aiofiles.open(template_file, mode='r') as f:[m[41m[m
+web/utils/render_template.py:51: trailing whitespace.
+[32m+[m[32m            content = await f.read()[m[41m[m
+web/utils/render_template.py:52: trailing whitespace.
+[32m+[m[32m        template = jinja2.Template(content, autoescape=True)[m[41m[m
+web/utils/render_template.py:53: trailing whitespace.
+[32m+[m[32m    except Exception as e:[m[41m[m
+web/utils/render_template.py:54: trailing whitespace.
+[32m+[m[32m        logging.error(f"Error reading template: {e}")[m[41m[m
+web/utils/render_template.py:55: trailing whitespace.
+[32m+[m[32m        return "Template Error"[m[41m[m
+web/utils/render_template.py:56: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:57: trailing whitespace.
+[32m+[m[32m    # Step 6: Prepare file name safely[m[41m[m
+web/utils/render_template.py:58: trailing whitespace.
+[32m+[m[32m    file_name = file_data.file_name.replace("_", " ") if file_data.file_name else f"Dekho_{id}.mkv"[m[41m[m
+web/utils/render_template.py:59: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:60: trailing whitespace.
+[32m+[m[32m    # Step 7: Render template with values[m[41m[m
+web/utils/render_template.py:61: trailing whitespace.
+[32m+[m[32m    return template.render([m[41m[m
+web/utils/render_template.py:62: trailing whitespace.
+[32m+[m[32m        file_name=file_name,[m[41m[m
+web/utils/render_template.py:63: trailing whitespace.
+[32m+[m[32m        file_url=src,[m[41m[m
+web/utils/render_template.py:64: trailing whitespace.
+[32m+[m[32m        file_size=file_size,[m[41m[m
+web/utils/render_template.py:65: trailing whitespace.
+[32m+[m[32m        file_unique_id=file_data.unique_id,[m[41m[m
+web/utils/render_template.py:66: trailing whitespace.
+[32m+[m[32m        template_ne=avbotz_template.NAME,[m[41m[m
+web/utils/render_template.py:67: trailing whitespace.
+[32m+[m[32m        disclaimer=avbotz_template.DISCLAIMER,[m[41m[m
+web/utils/render_template.py:68: trailing whitespace.
+[32m+[m[32m        report_link=avbotz_template.REPORT_LINK,[m[41m[m
+web/utils/render_template.py:69: trailing whitespace.
+[32m+[m[32m        colours=avbotz_template.COLOURS,[m[41m[m
+web/utils/render_template.py:70: trailing whitespace.
+[32m+[m[32m                                    )[m[41m[m
+web/utils/render_template.py:71: trailing whitespace.
+[32m+[m[32m# Dont Remove My Credit @AV_BOTz_UPDATE[m[41m [m
+web/utils/render_template.py:72: trailing whitespace.
+[32m+[m[32m# This Repo Is By @BOT_OWNER26[m[41m [m
+web/utils/render_template.py:73: trailing whitespace.
+[32m+[m[32m# For Any Kind Of Error Ask Us In Support Group @AV_SUPPORT_GROUP[m[41m[m
+web/utils/render_template.py:74: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:75: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:76: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:77: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:78: trailing whitespace.
+[32m+[m[41m[m
+web/utils/render_template.py:74: new blank line at EOF.
